@@ -1,6 +1,128 @@
-git init
-git add index.html logo-cappellaio.jpg
-git commit -m "Sito Il Cappellaio Matto Pisa"
-git branch -M main
-git remote add origin https://github.com/lorenzovalleggi-web/IL-CAPPELLAIO-MATTO.git
-git push -u origin main
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il Cappellaio Matto Pisa | Cartolibreria, Balloon Art & Stampa</title>
+  <style>
+    :root {
+      --arancio: #F16522;
+      --giallo: #FACC15;
+      --nero: #111827;
+      --bianco: #FFFFFF;
+      --grigio-chiaro: #F9FAFB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--grigio-chiaro);
+      color: var(--nero);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--nero);
+      color: var(--bianco);
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 4px solid var(--arancio);
+    }
+    .logo-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--bianco);
+      border: 2px solid var(--giallo);
+      flex-shrink: 0;
+    }
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--arancio), #d94e0f);
+      color: var(--bianco);
+      text-align: center;
+      padding: 3rem 1.5rem;
+    }
+    .hero-logo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: var(--bianco);
+      border: 4px solid var(--giallo);
+      margin-bottom: 1rem;
+    }
+    .hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto; }
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--bianco);
+      border-radius: 12px;
+      padding: 1.5rem;
+      border-top: 4px solid var(--arancio);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card h2 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--nero); }
+    footer {
+      background: var(--nero);
+      color: var(--bianco);
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+    }
+    footer a { color: var(--giallo); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-cappellaio.jpg" alt="Logo Il Cappellaio Matto Pisa">
+    </div>
+    <div>
+      <strong>Il Cappellaio Matto</strong><br>
+      <small>Cartolibreria • Balloon Art • Edicola • Stampa Personalizzata</small>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img class="hero-logo" src="logo-cappellaio.jpg" alt="Logo Il Cappellaio Matto Pisa">
+    <h1>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</h1>
+    <p>Progettazione grafica loghi, personalizzazione t-shirt, felpe, k-way, tazze e cappellini, allestimenti in palloncini, cartoleria ed edicola a Pisa.</p>
+  </section>
+
+  <main>
+    <article class="card">
+      <h2>Progettazione Grafica Loghi</h2>
+      <p>Realizzazione loghi per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+    </article>
+    <article class="card">
+      <h2>Stampa e Personalizzazione</h2>
+      <p>Personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura.</p>
+    </article>
+    <article class="card">
+      <h2>Balloon Art, Cartoleria ed Edicola</h2>
+      <p>Allestimenti in palloncini per eventi, articoli di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p><strong>Via Pilla 72, 56121 Pisa (PI)</strong></p>
+    <p>Tel: <a href="tel:0506161207">050 616 1207</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
+    <p>Facebook / Messenger: <a href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">cartolibreriailcappellaiomattoq</a></p>
+  </footer>
+</body>
+</html>

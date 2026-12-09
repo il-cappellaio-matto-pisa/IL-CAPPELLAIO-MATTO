@@ -126,3 +126,268 @@
   </footer>
 </body>
 </html>
+<!-- STILI DEDICATI ALLA SEZIONE PROGETTAZIONE GRAFICA LOGHI -->
+<style>
+  .loghi-section {
+    max-width: 980px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+  .loghi-box {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 2rem;
+    border-top: 5px solid #F16522;
+    box-shadow: 0 6px 24px rgba(17, 24, 39, 0.08);
+  }
+  .loghi-header {
+    margin-bottom: 1.5rem;
+  }
+  .loghi-badge {
+    display: inline-block;
+    background: #FACC15;
+    color: #111827;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
+  }
+  .loghi-header h2 {
+    font-size: 1.7rem;
+    color: #111827;
+    margin-bottom: 0.4rem;
+  }
+  .loghi-header p {
+    color: #374151;
+  }
+  .loghi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .loghi-cat {
+    background: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    border-left: 4px solid #F16522;
+    border-radius: 10px;
+    padding: 1rem;
+  }
+  .loghi-cat h3 {
+    font-size: 1.05rem;
+    color: #111827;
+    margin-bottom: 0.35rem;
+  }
+  .loghi-cat p {
+    font-size: 0.92rem;
+    color: #4B5563;
+  }
+  .loghi-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    background: #FFF7ED;
+    border: 1px solid #FDBA74;
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+  .loghi-field label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #111827;
+    margin-bottom: 0.35rem;
+  }
+  .loghi-field select,
+  .loghi-field input,
+  .loghi-field textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #FFFFFF;
+    color: #111827;
+  }
+  .loghi-field-full {
+    grid-column: 1 / -1;
+  }
+  .loghi-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+  .btn-arancio {
+    background: #F16522;
+    color: #FFFFFF;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .btn-nero {
+    background: #111827;
+    color: #FFFFFF;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .btn-giallo {
+    background: #FACC15;
+    color: #111827;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .loghi-feedback {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111827;
+    min-height: 1.2rem;
+  }
+</style>
+
+<!-- SEZIONE PROGETTAZIONE GRAFICA LOGHI -->
+<section id="progettazione-loghi" class="loghi-section">
+  <div class="loghi-box">
+    <div class="loghi-header">
+      <span class="loghi-badge">Studio Grafico • Pisa</span>
+      <h2>Progettazione Grafica Loghi</h2>
+      <p>Creiamo loghi originali e pronti per la stampa su abbigliamento, gadget, insegne e canali social per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+    </div>
+
+    <div class="loghi-grid">
+      <div class="loghi-cat">
+        <h3>Attività Commerciali</h3>
+        <p>Loghi distintivi per negozi, locali, artigiani e aziende, pensati per essere subito riconoscibili e stampabili.</p>
+      </div>
+      <div class="loghi-cat">
+        <h3>Gruppi Stadio</h3>
+        <p>Grafiche d'impatto per pezze, stendardi, sciarpe, adesivi e t-shirt da curva con forte leggibilità.</p>
+      </div>
+      <div class="loghi-cat">
+        <h3>Associazioni Sportive</h3>
+        <p>Stemmi e loghi per società e squadre, ideali per divise da gara, felpe, tute, cappellini e borsoni.</p>
+      </div>
+      <div class="loghi-cat">
+        <h3>Realtà Locali</h3>
+        <p>Identità visive per eventi, comitati, gruppi territoriali e iniziative a Pisa e dintorni.</p>
+      </div>
+    </div>
+
+    <div class="loghi-form-grid">
+      <div class="loghi-field">
+        <label for="tipo-logo">Categoria del logo</label>
+        <select id="tipo-logo">
+          <option value="Attività commerciale">Attività commerciale</option>
+          <option value="Gruppo stadio">Gruppo stadio</option>
+          <option value="Associazione sportiva">Associazione sportiva</option>
+          <option value="Realtà locale / evento">Realtà locale / evento</option>
+        </select>
+      </div>
+
+      <div class="loghi-field">
+        <label for="abbinamento-stampa">Abbinamento stampa / gadget</label>
+        <select id="abbinamento-stampa">
+          <option value="Solo progettazione logo">Solo progettazione logo</option>
+          <option value="Logo + T-shirt e Felpe">Logo + T-shirt e Felpe</option>
+          <option value="Logo + K-way, Cappellini e Tazze">Logo + K-way, Cappellini e Tazze</option>
+          <option value="Pacchetto completo logo + capi/gadget">Pacchetto completo logo + capi/gadget</option>
+        </select>
+      </div>
+
+      <div class="loghi-field">
+        <label for="nome-progetto">Nome o scritta nel logo</label>
+        <input id="nome-progetto" type="text" placeholder="Es. Curva Nord / ASD / Nome attività">
+      </div>
+
+      <div class="loghi-field">
+        <label for="colori-logo">Colori e stile desiderati</label>
+        <input id="colori-logo" type="text" placeholder="Es. Arancio/Nero, stile classico o moderno">
+      </div>
+
+      <div class="loghi-field loghi-field-full">
+        <label for="note-logo">Note o dettagli aggiuntivi</label>
+        <textarea id="note-logo" rows="2" placeholder="Indica eventuali simboli, quantità orientative di capi o tempistiche..."></textarea>
+      </div>
+    </div>
+
+    <div class="loghi-actions">
+      <a id="btn-email-logo" class="btn-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20progettazione%20logo">Richiedi via Email</a>
+      <button id="btn-copia-logo" class="btn-nero" type="button">Copia richiesta per Messenger</button>
+      <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+    </div>
+    <div id="loghi-feedback" class="loghi-feedback" aria-live="polite"></div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const tipoEl = document.getElementById("tipo-logo");
+    const stampaEl = document.getElementById("abbinamento-stampa");
+    const nomeEl = document.getElementById("nome-progetto");
+    const coloriEl = document.getElementById("colori-logo");
+    const noteEl = document.getElementById("note-logo");
+    const emailBtn = document.getElementById("btn-email-logo");
+    const copiaBtn = document.getElementById("btn-copia-logo");
+    const feedbackEl = document.getElementById("loghi-feedback");
+
+    function componiMessaggio() {
+      const tipo = tipoEl.value;
+      const stampa = stampaEl.value;
+      const nome = nomeEl.value.trim() || "Da definire";
+      const colori = coloriEl.value.trim() || "Da concordare";
+      const note = noteEl.value.trim() || "Nessuna nota aggiuntiva";
+
+      return (
+        "Ciao! Vorrei informazioni per la progettazione di un logo:\n" +
+        "- Categoria: " + tipo + "\n" +
+        "- Nome / Scritta: " + nome + "\n" +
+        "- Colori / Stile: " + colori + "\n" +
+        "- Abbinamento: " + stampa + "\n" +
+        "- Note: " + note
+      );
+    }
+
+    function aggiornaLinkEmail() {
+      const msg = componiMessaggio();
+      const oggetto = encodeURIComponent("Richiesta Logo - " + (nomeEl.value.trim() || tipoEl.value));
+      const corpo = encodeURIComponent(msg);
+      emailBtn.href = "mailto:alessiomagli1972@gmail.com?subject=" + oggetto + "&body=" + corpo;
+    }
+
+    [tipoEl, stampaEl, nomeEl, coloriEl, noteEl].forEach(function (el) {
+      el.addEventListener("input", aggiornaLinkEmail);
+      el.addEventListener("change", aggiornaLinkEmail);
+    });
+    aggiornaLinkEmail();
+
+    copiaBtn.addEventListener("click", function () {
+      const testo = componiMessaggio();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(testo).then(function () {
+          feedbackEl.textContent = "Richiesta copiata! Ora puoi incollarla direttamente su Messenger (cartolibreriailcappellaiomattoq).";
+        }).catch(function () {
+          feedbackEl.textContent = "Seleziona e copia manualmente il testo dal modulo.";
+        });
+      }
+    });
+  })();
+</script>

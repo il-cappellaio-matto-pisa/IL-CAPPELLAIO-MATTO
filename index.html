@@ -104,7 +104,7 @@
         <div class="campo campo-intero"><label for="logo-note">Note o dettagli aggiuntivi</label><textarea id="logo-note" rows="2" placeholder="Simboli, quantità orientative di capi o tempistiche..."></textarea></div>
       </div>
       <div class="bottoni">
-        <button id="btn-messenger-logo" class="btn-arancio" type="button">Invia su Messenger</button>
+        <button id="btn-whatsapp-logo" class="btn-arancio" type="button">Invia su WhatsApp</button>
         <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
         <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
       </div>
@@ -147,7 +147,7 @@
         <div class="campo campo-intero"><label for="stampa-note">Dettagli o scadenza</label><textarea id="stampa-note" rows="2" placeholder="Taglie, data dell'evento o altre indicazioni utili..."></textarea></div>
       </div>
       <div class="bottoni">
-        <button id="btn-messenger-stampa" class="btn-arancio" type="button">Invia su Messenger</button>
+        <button id="btn-whatsapp-stampa" class="btn-arancio" type="button">Invia su WhatsApp</button>
         <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
         <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
       </div>
@@ -181,7 +181,7 @@
         <div class="campo"><label for="balloon-note">Dettagli richiesta</label><input id="balloon-note" type="text" placeholder="Es. Arco palloncini, numero, ritiro in negozio..."></div>
       </div>
       <div class="bottoni">
-        <button id="btn-messenger-balloon" class="btn-arancio" type="button">Invia su Messenger</button>
+        <button id="btn-whatsapp-balloon" class="btn-arancio" type="button">Invia su WhatsApp</button>
         <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
         <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
       </div>
@@ -201,4 +201,66 @@
         </article>
         <article class="foto-card">
           <div class="foto-placeholder"><strong>Foto Maglie &amp; Felpe</strong><span>Inserisci qui: foto/stampa-1.jpg</span></div>
-          <div class="foto-corpo"><span class="foto-tag">Stampa</span><h3>Abbigliamento Personalizzato</h3><p>T-shirt, fel
+          <div class="foto-corpo"><span class="foto-tag">Stampa</span><h3>Abbigliamento Personalizzato</h3><p>T-shirt, felpe, k-way e cappellini stampati su misura per gruppi, eventi e divise.</p></div>
+        </article>
+        <article class="foto-card">
+          <div class="foto-placeholder"><strong>Foto Tazze &amp; Gadget</strong><span>Inserisci qui: foto/stampa-2.jpg</span></div>
+          <div class="foto-corpo"><span class="foto-tag">Gadget</span><h3>Tazze e Gadget Su Misura</h3><p>Idee regalo, tazze personalizzate e gadget promozionali pronti per il ritiro in negozio.</p></div>
+        </article>
+        <article class="foto-card">
+          <div class="foto-placeholder"><strong>Foto Feste &amp; Numeri</strong><span>Inserisci qui: foto/balloon-1.jpg</span></div>
+          <div class="foto-corpo"><span class="foto-tag">Balloon Art</span><h3>Compleanni e Composizioni</h3><p>Numeri giganti, bouquet di palloncini e allestimenti colorati per feste e ricorrenze.</p></div>
+        </article>
+        <article class="foto-card">
+          <div class="foto-placeholder"><strong>Foto Archi &amp; Colonne</strong><span>Inserisci qui: foto/balloon-2.jpg</span></div>
+          <div class="foto-corpo"><span class="foto-tag">Eventi</span><h3>Inaugurazioni e Cerimonie</h3><p>Archi, colonne e scenografie in palloncini per aperture negozi, lauree ed eventi.</p></div>
+        </article>
+        <article class="foto-card">
+          <div class="foto-placeholder"><strong>Foto Negozio Via Pilla 72</strong><span>Inserisci qui: foto/negozio-1.jpg</span></div>
+          <div class="foto-corpo"><span class="foto-tag">Punto Vendita</span><h3>Cartoleria ed Edicola a Pisa</h3><p>Il punto vendita in Via Pilla 72 con articoli di cancelleria, idee regalo, quotidiani e riviste.</p></div>
+        </article>
+      </div>
+      <div class="bottoni">
+        <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Vedi altre foto su Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contatti">
+    <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
+    <p>Via Pilla 72, 56121 Pisa (PI)</p>
+    <p>Tel: <a href="tel:0506161207">050 616 1207</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
+    <p>Facebook: <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">ilcappellaiomattopisa</a></p>
+  </footer>
+
+  <script>
+    var WHATSAPP_NUMERO = "390506161207";
+    function inviaSuWhatsApp(testo, esitoEl) {
+      var url = "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(testo);
+      window.open(url, "_blank", "noopener");
+      if (esitoEl) {
+        esitoEl.textContent = "Chat WhatsApp aperta con il messaggio già compilato: premi Invia per inviare la richiesta.";
+      }
+    }
+    (function () {
+      var cat = document.getElementById("logo-cat"), stampa = document.getElementById("logo-stampa"), nome = document.getElementById("logo-nome"), colori = document.getElementById("logo-colori"), note = document.getElementById("logo-note"), btn = document.getElementById("btn-whatsapp-logo"), esito = document.getElementById("esito-logo");
+      btn.addEventListener("click", function () {
+        inviaSuWhatsApp("Ciao! Vorrei informazioni per la progettazione di un logo:\n- Categoria: " + cat.value + "\n- Nome / Scritta: " + (nome.value.trim() || "Da definire") + "\n- Colori / Stile: " + (colori.value.trim() || "Da concordare") + "\n- Abbinamento: " + stampa.value + "\n- Note: " + (note.value.trim() || "Nessuna nota aggiuntiva"), esito);
+      });
+    })();
+    (function () {
+      var art = document.getElementById("stampa-articolo"), graf = document.getElementById("stampa-grafica"), qta = document.getElementById("stampa-qta"), det = document.getElementById("stampa-dettagli"), note = document.getElementById("stampa-note"), btn = document.getElementById("btn-whatsapp-stampa"), esito = document.getElementById("esito-stampa");
+      btn.addEventListener("click", function () {
+        inviaSuWhatsApp("Ciao! Vorrei un preventivo per stampa e personalizzazione:\n- Articolo: " + art.value + "\n- Grafica / Logo: " + graf.value + "\n- Quantità indicativa: " + (qta.value.trim() || "Da definire") + "\n- Colori / Posizione: " + (det.value.trim() || "Da concordare") + "\n- Note / Scadenza: " + (note.value.trim() || "Nessuna nota aggiuntiva"), esito);
+      });
+    })();
+    (function () {
+      var srv = document.getElementById("balloon-servizio"), data = document.getElementById("balloon-data"), col = document.getElementById("balloon-colori"), note = document.getElementById("balloon-note"), btn = document.getElementById("btn-whatsapp-balloon"), esito = document.getElementById("esito-balloon");
+      btn.addEventListener("click", function () {
+        inviaSuWhatsApp("Ciao! Vorrei informazioni su Balloon Art / Cartoleria / Edicola:\n- Servizio: " + srv.value + "\n- Data evento / ritiro: " + (data.value.trim() || "Da definire") + "\n- Tema / Colori: " + (col.value.trim() || "Da concordare") + "\n- Dettagli: " + (note.value.trim() || "Nessun dettaglio aggiuntivo"), esito);
+      });
+    })();
+  </script>
+</body>
+</html>

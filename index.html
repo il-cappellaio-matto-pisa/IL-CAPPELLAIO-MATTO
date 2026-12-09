@@ -12,6 +12,9 @@
       --bianco: #FFFFFF;
       --grigio-chiaro: #F9FAFB;
     }
+    html {
+      scroll-behavior: smooth;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: system-ui, -apple-system, sans-serif;
@@ -43,15 +46,42 @@
       object-fit: cover;
       display: block;
     }
+    .quick-nav {
+      background: #1F2937;
+      border-bottom: 2px solid var(--giallo);
+      padding: 0.65rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .quick-nav a {
+      background: var(--nero);
+      color: var(--bianco);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .quick-nav a:hover {
+      background: var(--arancio);
+      color: var(--bianco);
+      border-color: var(--arancio);
+    }
     .hero {
       background: linear-gradient(135deg, var(--arancio), #d94e0f);
       color: var(--bianco);
       text-align: center;
-      padding: 3rem 1.5rem;
+      padding: 2.75rem 1.5rem;
     }
     .hero-logo {
-      width: 140px;
-      height: 140px;
+      width: 132px;
+      height: 132px;
       border-radius: 50%;
       object-fit: cover;
       background: var(--bianco);
@@ -59,32 +89,210 @@
       margin-bottom: 1rem;
     }
     .hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-    .hero p { font-size: 1.1rem; max-width: 700px; margin: 0 auto; }
-    main {
-      max-width: 960px;
-      margin: 2rem auto;
+    .hero p { font-size: 1.08rem; max-width: 720px; margin: 0 auto; }
+
+    .overview-grid {
+      max-width: 980px;
+      margin: 2rem auto 0;
       padding: 0 1rem;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 1.25rem;
     }
-    .card {
+    .overview-card {
       background: var(--bianco);
       border-radius: 12px;
-      padding: 1.5rem;
+      padding: 1.4rem;
       border-top: 4px solid var(--arancio);
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
     }
-    .card h2 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--nero); }
+    .overview-card h2 { font-size: 1.18rem; margin-bottom: 0.4rem; color: var(--nero); }
+    .overview-card p { font-size: 0.95rem; color: #374151; }
+    .jump-link {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--nero);
+      color: var(--giallo);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+    }
+    .jump-link:hover {
+      background: var(--arancio);
+      color: var(--bianco);
+    }
+
+    .service-section {
+      max-width: 980px;
+      margin: 2.25rem auto;
+      padding: 0 1rem;
+      scroll-margin-top: 64px;
+    }
+    .service-box {
+      background: var(--bianco);
+      border-radius: 16px;
+      padding: 2rem;
+      border-top: 5px solid var(--arancio);
+      box-shadow: 0 6px 24px rgba(17, 24, 39, 0.08);
+    }
+    .service-box.border-nero {
+      border-top-color: var(--nero);
+    }
+    .service-box.border-giallo {
+      border-top-color: var(--giallo);
+    }
+    .service-header {
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--giallo);
+      color: var(--nero);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    .badge.badge-arancio {
+      background: var(--arancio);
+      color: var(--bianco);
+    }
+    .badge.badge-nero {
+      background: var(--nero);
+      color: var(--giallo);
+    }
+    .service-header h2 {
+      font-size: 1.65rem;
+      color: var(--nero);
+      margin-bottom: 0.4rem;
+    }
+    .service-header p {
+      color: #374151;
+    }
+    .sub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+    .sub-card {
+      background: var(--grigio-chiaro);
+      border: 1px solid #E5E7EB;
+      border-left: 4px solid var(--arancio);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .sub-card h3 {
+      font-size: 1.02rem;
+      color: var(--nero);
+      margin-bottom: 0.35rem;
+    }
+    .sub-card p {
+      font-size: 0.92rem;
+      color: #4B5563;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      background: #FFF7ED;
+      border: 1px solid #FDBA74;
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .form-grid.neutral {
+      background: var(--grigio-chiaro);
+      border-color: #D1D5DB;
+    }
+    .field label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--nero);
+      margin-bottom: 0.35rem;
+    }
+    .field select,
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid #D1D5DB;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--bianco);
+      color: var(--nero);
+    }
+    .field-full {
+      grid-column: 1 / -1;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+    .btn-arancio {
+      background: var(--arancio);
+      color: var(--bianco);
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-nero {
+      background: var(--nero);
+      color: var(--bianco);
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-giallo {
+      background: var(--giallo);
+      color: var(--nero);
+      border: none;
+      padding: 0.8rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .feedback {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--nero);
+      min-height: 1.2rem;
+    }
     footer {
       background: var(--nero);
       color: var(--bianco);
       text-align: center;
-      padding: 2rem 1rem;
-      margin-top: 2rem;
+      padding: 2.25rem 1rem;
+      margin-top: 2.5rem;
+      border-top: 4px solid var(--arancio);
       font-size: 0.95rem;
+      scroll-margin-top: 64px;
     }
-    footer a { color: var(--giallo); text-decoration: none; }
+    footer p { margin-bottom: 0.45rem; }
+    footer a { color: var(--giallo); text-decoration: none; font-weight: 600; }
   </style>
 </head>
 <body>
@@ -98,594 +306,194 @@
     </div>
   </header>
 
+  <nav class="quick-nav" aria-label="Collegamenti rapidi alle sezioni">
+    <a href="#progettazione-loghi">Progettazione Loghi</a>
+    <a href="#stampa-personalizzazione">Stampa e Personalizzazione</a>
+    <a href="#balloon-edicola">Balloon Art, Cartoleria & Edicola</a>
+    <a href="#contatti">Via Pilla 72 • Contatti</a>
+  </nav>
+
   <section class="hero">
     <img class="hero-logo" src="logo-cappellaio.jpg" alt="Logo Il Cappellaio Matto Pisa">
     <h1>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</h1>
     <p>Progettazione grafica loghi, personalizzazione t-shirt, felpe, k-way, tazze e cappellini, allestimenti in palloncini, cartoleria ed edicola a Pisa.</p>
   </section>
 
-  <main>
-    <article class="card">
-      <h2>Progettazione Grafica Loghi</h2>
-      <p>Realizzazione loghi per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+  <!-- COLLEGAMENTI RAPIDI DALLE 3 AREE PRINCIPALI -->
+  <section class="overview-grid" aria-label="Panoramica servizi">
+    <article class="overview-card">
+      <div>
+        <h2>Progettazione Grafica Loghi</h2>
+        <p>Realizzazione loghi per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+      </div>
+      <a class="jump-link" href="#progettazione-loghi">Vai al modulo loghi →</a>
     </article>
-    <article class="card">
-      <h2>Stampa e Personalizzazione</h2>
-      <p>Personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura.</p>
+
+    <article class="overview-card">
+      <div>
+        <h2>Stampa e Personalizzazione</h2>
+        <p>Personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura.</p>
+      </div>
+      <a class="jump-link" href="#stampa-personalizzazione">Vai a stampa e gadget →</a>
     </article>
-    <article class="card">
-      <h2>Balloon Art, Cartoleria ed Edicola</h2>
-      <p>Allestimenti in palloncini per eventi, articoli di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
+
+    <article class="overview-card">
+      <div>
+        <h2>Balloon Art, Cartoleria ed Edicola</h2>
+        <p>Allestimenti in palloncini per eventi, articoli di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
+      </div>
+      <a class="jump-link" href="#balloon-edicola">Vai a Balloon Art & Edicola →</a>
     </article>
-  </main>
+  </section>
 
-  <footer>
-    <p><strong>Via Pilla 72, 56121 Pisa (PI)</strong></p>
-    <p>Tel: <a href="tel:0506161207">050 616 1207</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
-    <p>Facebook / Messenger: <a href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">cartolibreriailcappellaiomattoq</a></p>
-  </footer>
-</body>
-</html>
-<!-- STILI DEDICATI ALLA SEZIONE PROGETTAZIONE GRAFICA LOGHI -->
-<style>
-  .loghi-section {
-    max-width: 980px;
-    margin: 2.5rem auto;
-    padding: 0 1rem;
-  }
-  .loghi-box {
-    background: #FFFFFF;
-    border-radius: 16px;
-    padding: 2rem;
-    border-top: 5px solid #F16522;
-    box-shadow: 0 6px 24px rgba(17, 24, 39, 0.08);
-  }
-  .loghi-header {
-    margin-bottom: 1.5rem;
-  }
-  .loghi-badge {
-    display: inline-block;
-    background: #FACC15;
-    color: #111827;
-    font-weight: 700;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    padding: 0.25rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 0.5rem;
-  }
-  .loghi-header h2 {
-    font-size: 1.7rem;
-    color: #111827;
-    margin-bottom: 0.4rem;
-  }
-  .loghi-header p {
-    color: #374151;
-  }
-  .loghi-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 1rem;
-    margin-bottom: 2rem;
-  }
-  .loghi-cat {
-    background: #F9FAFB;
-    border: 1px solid #E5E7EB;
-    border-left: 4px solid #F16522;
-    border-radius: 10px;
-    padding: 1rem;
-  }
-  .loghi-cat h3 {
-    font-size: 1.05rem;
-    color: #111827;
-    margin-bottom: 0.35rem;
-  }
-  .loghi-cat p {
-    font-size: 0.92rem;
-    color: #4B5563;
-  }
-  .loghi-form-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1rem;
-    background: #FFF7ED;
-    border: 1px solid #FDBA74;
-    border-radius: 12px;
-    padding: 1.25rem;
-  }
-  .loghi-field label {
-    display: block;
-    font-weight: 700;
-    font-size: 0.9rem;
-    color: #111827;
-    margin-bottom: 0.35rem;
-  }
-  .loghi-field select,
-  .loghi-field input,
-  .loghi-field textarea {
-    width: 100%;
-    padding: 0.65rem 0.75rem;
-    border: 1px solid #D1D5DB;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 0.95rem;
-    background: #FFFFFF;
-    color: #111827;
-  }
-  .loghi-field-full {
-    grid-column: 1 / -1;
-  }
-  .loghi-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 1.25rem;
-  }
-  .btn-arancio {
-    background: #F16522;
-    color: #FFFFFF;
-    border: none;
-    padding: 0.8rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    text-decoration: none;
-    font-size: 0.95rem;
-  }
-  .btn-nero {
-    background: #111827;
-    color: #FFFFFF;
-    border: none;
-    padding: 0.8rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    text-decoration: none;
-    font-size: 0.95rem;
-  }
-  .btn-giallo {
-    background: #FACC15;
-    color: #111827;
-    border: none;
-    padding: 0.8rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    text-decoration: none;
-    font-size: 0.95rem;
-  }
-  .loghi-feedback {
-    margin-top: 0.75rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #111827;
-    min-height: 1.2rem;
-  }
-</style>
+  <!-- 1. SEZIONE PROGETTAZIONE GRAFICA LOGHI -->
+  <section id="progettazione-loghi" class="service-section">
+    <div class="service-box">
+      <div class="service-header">
+        <span class="badge">Studio Grafico • Pisa</span>
+        <h2>Progettazione Grafica Loghi</h2>
+        <p>Creiamo loghi originali e pronti per la stampa su abbigliamento, gadget, insegne e canali social per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+      </div>
 
-<!-- SEZIONE PROGETTAZIONE GRAFICA LOGHI -->
-<section id="progettazione-loghi" class="loghi-section">
-  <div class="loghi-box">
-    <div class="loghi-header">
-      <span class="loghi-badge">Studio Grafico • Pisa</span>
-      <h2>Progettazione Grafica Loghi</h2>
-      <p>Creiamo loghi originali e pronti per la stampa su abbigliamento, gadget, insegne e canali social per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+      <div class="sub-grid">
+        <div class="sub-card">
+          <h3>Attività Commerciali</h3>
+          <p>Loghi distintivi per negozi, locali, artigiani e aziende, pensati per essere subito riconoscibili e stampabili.</p>
+        </div>
+        <div class="sub-card">
+          <h3>Gruppi Stadio</h3>
+          <p>Grafiche d'impatto per pezze, stendardi, sciarpe, adesivi e t-shirt da curva con forte leggibilità.</p>
+        </div>
+        <div class="sub-card">
+          <h3>Associazioni Sportive</h3>
+          <p>Stemmi e loghi per società e squadre, ideali per divise da gara, felpe, tute, cappellini e borsoni.</p>
+        </div>
+        <div class="sub-card">
+          <h3>Realtà Locali</h3>
+          <p>Identità visive per eventi, comitati, gruppi territoriali e iniziative a Pisa e dintorni.</p>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="tipo-logo">Categoria del logo</label>
+          <select id="tipo-logo">
+            <option value="Attività commerciale">Attività commerciale</option>
+            <option value="Gruppo stadio">Gruppo stadio</option>
+            <option value="Associazione sportiva">Associazione sportiva</option>
+            <option value="Realtà locale / evento">Realtà locale / evento</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="abbinamento-stampa">Abbinamento stampa / gadget</label>
+          <select id="abbinamento-stampa">
+            <option value="Solo progettazione logo">Solo progettazione logo</option>
+            <option value="Logo + T-shirt e Felpe">Logo + T-shirt e Felpe</option>
+            <option value="Logo + K-way, Cappellini e Tazze">Logo + K-way, Cappellini e Tazze</option>
+            <option value="Pacchetto completo logo + capi/gadget">Pacchetto completo logo + capi/gadget</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="nome-progetto">Nome o scritta nel logo</label>
+          <input id="nome-progetto" type="text" placeholder="Es. Curva Nord / ASD / Nome attività">
+        </div>
+
+        <div class="field">
+          <label for="colori-logo">Colori e stile desiderati</label>
+          <input id="colori-logo" type="text" placeholder="Es. Arancio/Nero, stile classico o moderno">
+        </div>
+
+        <div class="field field-full">
+          <label for="note-logo">Note o dettagli aggiuntivi</label>
+          <textarea id="note-logo" rows="2" placeholder="Indica eventuali simboli, quantità orientative di capi o tempistiche..."></textarea>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a id="btn-email-logo" class="btn-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20progettazione%20logo">Richiedi via Email</a>
+        <button id="btn-copia-logo" class="btn-nero" type="button">Copia richiesta per Messenger</button>
+        <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+      </div>
+      <div id="loghi-feedback" class="feedback" aria-live="polite"></div>
     </div>
+  </section>
 
-    <div class="loghi-grid">
-      <div class="loghi-cat">
-        <h3>Attività Commerciali</h3>
-        <p>Loghi distintivi per negozi, locali, artigiani e aziende, pensati per essere subito riconoscibili e stampabili.</p>
+  <!-- 2. SEZIONE STAMPA E PERSONALIZZAZIONE -->
+  <section id="stampa-personalizzazione" class="service-section">
+    <div class="service-box border-nero">
+      <div class="service-header">
+        <span class="badge badge-arancio">Abbigliamento & Gadget • Via Pilla 72, Pisa</span>
+        <h2>Stampa e Personalizzazione</h2>
+        <p>Realizziamo personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura per singoli clienti, eventi, squadre, gruppi stadio e attività commerciali.</p>
       </div>
-      <div class="loghi-cat">
-        <h3>Gruppi Stadio</h3>
-        <p>Grafiche d'impatto per pezze, stendardi, sciarpe, adesivi e t-shirt da curva con forte leggibilità.</p>
+
+      <div class="sub-grid">
+        <div class="sub-card">
+          <h3>T-shirt e Felpe</h3>
+          <p>Ideali per gruppi, eventi, compleanni, divise o promozioni, con grafica o logo stampato sul fronte, sul retro o su entrambi.</p>
+        </div>
+        <div class="sub-card">
+          <h3>K-way e Cappellini</h3>
+          <p>Capi pratici e resistenti per trasferte, attività all'aperto, gruppi stadio, associazioni sportive e realtà locali.</p>
+        </div>
+        <div class="sub-card">
+          <h3>Tazze e Gadget su Misura</h3>
+          <p>Tazze personalizzate e gadget dedicati per regali, ricorrenze, eventi o merchandising del punto vendita.</p>
+        </div>
       </div>
-      <div class="loghi-cat">
-        <h3>Associazioni Sportive</h3>
-        <p>Stemmi e loghi per società e squadre, ideali per divise da gara, felpe, tute, cappellini e borsoni.</p>
+
+      <div class="form-grid neutral">
+        <div class="field">
+          <label for="supporto-stampa">Articolo da personalizzare</label>
+          <select id="supporto-stampa">
+            <option value="T-shirt">T-shirt</option>
+            <option value="Felpe">Felpe</option>
+            <option value="K-way">K-way</option>
+            <option value="Tazze">Tazze</option>
+            <option value="Cappellini">Cappellini</option>
+            <option value="Gadget su misura / assortimento">Gadget su misura / assortimento</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="stato-grafica">Grafica / Logo</label>
+          <select id="stato-grafica">
+            <option value="Ho già una grafica o un logo">Ho già una grafica o un logo</option>
+            <option value="Da realizzare insieme (progettazione logo)">Da realizzare insieme (progettazione logo)</option>
+            <option value="Solo scritta o idea da impostare">Solo scritta o idea da impostare</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="quantita-stampa">Quantità indicativa</label>
+          <input id="quantita-stampa" type="text" placeholder="Es. 1 pezzo, 15 maglie, 30 gadget">
+        </div>
+
+        <div class="field">
+          <label for="colori-capi">Colori capi/gadget e posizione stampa</label>
+          <input id="colori-capi" type="text" placeholder="Es. Nero/Arancio, fronte cuore + schiena">
+        </div>
+
+        <div class="field field-full">
+          <label for="note-stampa">Dettagli o scadenza</label>
+          <textarea id="note-stampa" rows="2" placeholder="Indica taglie, data dell'evento o altre indicazioni utili..."></textarea>
+        </div>
       </div>
-      <div class="loghi-cat">
-        <h3>Realtà Locali</h3>
-        <p>Identità visive per eventi, comitati, gruppi territoriali e iniziative a Pisa e dintorni.</p>
+
+      <div class="actions">
+        <a id="btn-email-stampa" class="btn-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20stampa%20personalizzata">Richiedi via Email</a>
+        <button id="btn-copia-stampa" class="btn-nero" type="button">Copia richiesta per Messenger</button>
+        <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
       </div>
+      <div id="stampa-feedback" class="feedback" aria-live="polite"></div>
     </div>
+  </section>
 
-    <div class="loghi-form-grid">
-      <div class="loghi-field">
-        <label for="tipo-logo">Categoria del logo</label>
-        <select id="tipo-logo">
-          <option value="Attività commerciale">Attività commerciale</option>
-          <option value="Gruppo stadio">Gruppo stadio</option>
-          <option value="Associazione sportiva">Associazione sportiva</option>
-          <option value="Realtà locale / evento">Realtà locale / evento</option>
-        </select>
-      </div>
-
-      <div class="loghi-field">
-        <label for="abbinamento-stampa">Abbinamento stampa / gadget</label>
-        <select id="abbinamento-stampa">
-          <option value="Solo progettazione logo">Solo progettazione logo</option>
-          <option value="Logo + T-shirt e Felpe">Logo + T-shirt e Felpe</option>
-          <option value="Logo + K-way, Cappellini e Tazze">Logo + K-way, Cappellini e Tazze</option>
-          <option value="Pacchetto completo logo + capi/gadget">Pacchetto completo logo + capi/gadget</option>
-        </select>
-      </div>
-
-      <div class="loghi-field">
-        <label for="nome-progetto">Nome o scritta nel logo</label>
-        <input id="nome-progetto" type="text" placeholder="Es. Curva Nord / ASD / Nome attività">
-      </div>
-
-      <div class="loghi-field">
-        <label for="colori-logo">Colori e stile desiderati</label>
-        <input id="colori-logo" type="text" placeholder="Es. Arancio/Nero, stile classico o moderno">
-      </div>
-
-      <div class="loghi-field loghi-field-full">
-        <label for="note-logo">Note o dettagli aggiuntivi</label>
-        <textarea id="note-logo" rows="2" placeholder="Indica eventuali simboli, quantità orientative di capi o tempistiche..."></textarea>
-      </div>
-    </div>
-
-    <div class="loghi-actions">
-      <a id="btn-email-logo" class="btn-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20progettazione%20logo">Richiedi via Email</a>
-      <button id="btn-copia-logo" class="btn-nero" type="button">Copia richiesta per Messenger</button>
-      <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
-    </div>
-    <div id="loghi-feedback" class="loghi-feedback" aria-live="polite"></div>
-  </div>
-</section>
-
-<script>
-  (function () {
-    const tipoEl = document.getElementById("tipo-logo");
-    const stampaEl = document.getElementById("abbinamento-stampa");
-    const nomeEl = document.getElementById("nome-progetto");
-    const coloriEl = document.getElementById("colori-logo");
-    const noteEl = document.getElementById("note-logo");
-    const emailBtn = document.getElementById("btn-email-logo");
-    const copiaBtn = document.getElementById("btn-copia-logo");
-    const feedbackEl = document.getElementById("loghi-feedback");
-
-    function componiMessaggio() {
-      const tipo = tipoEl.value;
-      const stampa = stampaEl.value;
-      const nome = nomeEl.value.trim() || "Da definire";
-      const colori = coloriEl.value.trim() || "Da concordare";
-      const note = noteEl.value.trim() || "Nessuna nota aggiuntiva";
-
-      return (
-        "Ciao! Vorrei informazioni per la progettazione di un logo:\n" +
-        "- Categoria: " + tipo + "\n" +
-        "- Nome / Scritta: " + nome + "\n" +
-        "- Colori / Stile: " + colori + "\n" +
-        "- Abbinamento: " + stampa + "\n" +
-        "- Note: " + note
-      );
-    }
-
-    function aggiornaLinkEmail() {
-      const msg = componiMessaggio();
-      const oggetto = encodeURIComponent("Richiesta Logo - " + (nomeEl.value.trim() || tipoEl.value));
-      const corpo = encodeURIComponent(msg);
-      emailBtn.href = "mailto:alessiomagli1972@gmail.com?subject=" + oggetto + "&body=" + corpo;
-    }
-
-    [tipoEl, stampaEl, nomeEl, coloriEl, noteEl].forEach(function (el) {
-      el.addEventListener("input", aggiornaLinkEmail);
-      el.addEventListener("change", aggiornaLinkEmail);
-    });
-    aggiornaLinkEmail();
-
-    copiaBtn.addEventListener("click", function () {
-      const testo = componiMessaggio();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(testo).then(function () {
-          feedbackEl.textContent = "Richiesta copiata! Ora puoi incollarla direttamente su Messenger (cartolibreriailcappellaiomattoq).";
-        }).catch(function () {
-          feedbackEl.textContent = "Seleziona e copia manualmente il testo dal modulo.";
-        });
-      }
-    });
-  })();
-</script>
-<!-- STILI DEDICATI ALLA SEZIONE STAMPA E PERSONALIZZAZIONE -->
-<style>
-  .stampa-section {
-    max-width: 980px;
-    margin: 2.5rem auto;
-    padding: 0 1rem;
-  }
-  .stampa-box {
-    background: #FFFFFF;
-    border-radius: 16px;
-    padding: 2rem;
-    border-top: 5px solid #111827;
-    box-shadow: 0 6px 24px rgba(17, 24, 39, 0.08);
-  }
-  .stampa-header {
-    margin-bottom: 1.5rem;
-  }
-  .stampa-badge {
-    display: inline-block;
-    background: #F16522;
-    color: #FFFFFF;
-    font-weight: 700;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    padding: 0.25rem 0.7rem;
-    border-radius: 999px;
-    margin-bottom: 0.5rem;
-  }
-  .stampa-header h2 {
-    font-size: 1.7rem;
-    color: #111827;
-    margin-bottom: 0.4rem;
-  }
-  .stampa-header p {
-    color: #374151;
-  }
-  .stampa-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1rem;
-    margin-bottom: 2rem;
-  }
-  .stampa-item {
-    background: #F9FAFB;
-    border: 1px solid #E5E7EB;
-    border-top: 4px solid #FACC15;
-    border-radius: 10px;
-    padding: 1rem;
-  }
-  .stampa-item h3 {
-    font-size: 1.05rem;
-    color: #111827;
-    margin-bottom: 0.35rem;
-  }
-  .stampa-item p {
-    font-size: 0.92rem;
-    color: #4B5563;
-  }
-  .stampa-form-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1rem;
-    background: #F9FAFB;
-    border: 1px solid #D1D5DB;
-    border-radius: 12px;
-    padding: 1.25rem;
-  }
-  .stampa-field label {
-    display: block;
-    font-weight: 700;
-    font-size: 0.9rem;
-    color: #111827;
-    margin-bottom: 0.35rem;
-  }
-  .stampa-field select,
-  .stampa-field input,
-  .stampa-field textarea {
-    width: 100%;
-    padding: 0.65rem 0.75rem;
-    border: 1px solid #D1D5DB;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 0.95rem;
-    background: #FFFFFF;
-    color: #111827;
-  }
-  .stampa-field-full {
-    grid-column: 1 / -1;
-  }
-  .stampa-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 1.25rem;
-  }
-  .btn-stampa-arancio {
-    background: #F16522;
-    color: #FFFFFF;
-    border: none;
-    padding: 0.8rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    text-decoration: none;
-    font-size: 0.95rem;
-  }
-  .btn-stampa-nero {
-    background: #111827;
-    color: #FFFFFF;
-    border: none;
-    padding: 0.8rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    text-decoration: none;
-    font-size: 0.95rem;
-  }
-  .btn-stampa-giallo {
-    background: #FACC15;
-    color: #111827;
-    border: none;
-    padding: 0.8rem 1.2rem;
-    border-radius: 8px;
-    font-weight: 700;
-    cursor: pointer;
-    text-decoration: none;
-    font-size: 0.95rem;
-  }
-  .stampa-feedback {
-    margin-top: 0.75rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: #111827;
-    min-height: 1.2rem;
-  }
-</style>
-
-<!-- SEZIONE STAMPA E PERSONALIZZAZIONE -->
-<section id="stampa-personalizzazione" class="stampa-section">
-  <div class="stampa-box">
-    <div class="stampa-header">
-      <span class="stampa-badge">Abbigliamento & Gadget • Via Pilla 72, Pisa</span>
-      <h2>Stampa e Personalizzazione</h2>
-      <p>Realizziamo personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura per singoli clienti, eventi, squadre, gruppi stadio e attività commerciali.</p>
-    </div>
-
-    <div class="stampa-grid">
-      <div class="stampa-item">
-        <h3>T-shirt e Felpe</h3>
-        <p>Ideali per gruppi, eventi, compleanni, divise o promozioni, con grafica o logo stampato sul fronte, sul retro o su entrambi.</p>
-      </div>
-      <div class="stampa-item">
-        <h3>K-way e Cappellini</h3>
-        <p>Capi pratici e resistenti per trasferte, attività all'aperto, gruppi stadio, associazioni sportive e realtà locali.</p>
-      </div>
-      <div class="stampa-item">
-        <h3>Tazze e Gadget su Misura</h3>
-        <p>Tazze personalizzate e gadget dedicati per regali, ricorrenze, eventi o merchandising del punto vendita.</p>
-      </div>
-    </div>
-
-    <div class="stampa-form-grid">
-      <div class="stampa-field">
-        <label for="supporto-stampa">Articolo da personalizzare</label>
-        <select id="supporto-stampa">
-          <option value="T-shirt">T-shirt</option>
-          <option value="Felpe">Felpe</option>
-          <option value="K-way">K-way</option>
-          <option value="Tazze">Tazze</option>
-          <option value="Cappellini">Cappellini</option>
-          <option value="Gadget su misura / assortimento">Gadget su misura / assortimento</option>
-        </select>
-      </div>
-
-      <div class="stampa-field">
-        <label for="stato-grafica">Grafica / Logo</label>
-        <select id="stato-grafica">
-          <option value="Ho già una grafica o un logo">Ho già una grafica o un logo</option>
-          <option value="Da realizzare insieme (progettazione logo)">Da realizzare insieme (progettazione logo)</option>
-          <option value="Solo scritta o idea da impostare">Solo scritta o idea da impostare</option>
-        </select>
-      </div>
-
-      <div class="stampa-field">
-        <label for="quantita-stampa">Quantità indicativa</label>
-        <input id="quantita-stampa" type="text" placeholder="Es. 1 pezzo, 15 maglie, 30 gadget">
-      </div>
-
-      <div class="stampa-field">
-        <label for="colori-capi">Colori capi/gadget e posizione stampa</label>
-        <input id="colori-capi" type="text" placeholder="Es. Nero/Arancio, fronte cuore + schiena">
-      </div>
-
-      <div class="stampa-field stampa-field-full">
-        <label for="note-stampa">Dettagli o scadenza</label>
-        <textarea id="note-stampa" rows="2" placeholder="Indica taglie, data dell'evento o altre indicazioni utili..."></textarea>
-      </div>
-    </div>
-
-    <div class="stampa-actions">
-      <a id="btn-email-stampa" class="btn-stampa-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20stampa%20personalizzata">Richiedi via Email</a>
-      <button id="btn-copia-stampa" class="btn-stampa-nero" type="button">Copia richiesta per Messenger</button>
-      <a class="btn-stampa-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
-    </div>
-    <div id="stampa-feedback" class="stampa-feedback" aria-live="polite"></div>
-  </div>
-</section>
-
-<script>
-  (function () {
-    const supportoEl = document.getElementById("supporto-stampa");
-    const graficaEl = document.getElementById("stato-grafica");
-    const quantitaEl = document.getElementById("quantita-stampa");
-    const coloriEl = document.getElementById("colori-capi");
-    const noteEl = document.getElementById("note-stampa");
-    const emailBtn = document.getElementById("btn-email-stampa");
-    const copiaBtn = document.getElementById("btn-copia-stampa");
-    const feedbackEl = document.getElementById("stampa-feedback");
-
-    function componiMessaggioStampa() {
-      const supporto = supportoEl.value;
-      const grafica = graficaEl.value;
-      const quantita = quantitaEl.value.trim() || "Da definire";
-      const colori = coloriEl.value.trim() || "Da concordare";
-      const note = noteEl.value.trim() || "Nessuna nota aggiuntiva";
-
-      return (
-        "Ciao! Vorrei un preventivo per stampa e personalizzazione:\n" +
-        "- Articolo: " + supporto + "\n" +
-        "- Grafica / Logo: " + grafica + "\n" +
-        "- Quantità indicativa: " + quantita + "\n" +
-        "- Colori / Posizione: " + colori + "\n" +
-        "- Note / Scadenza: " + note
-      );
-    }
-
-    function aggiornaLinkEmailStampa() {
-      const msg = componiMessaggioStampa();
-      const oggetto = encodeURIComponent("Richiesta Stampa - " + supportoEl.value);
-      const corpo = encodeURIComponent(msg);
-      emailBtn.href = "mailto:alessiomagli1972@gmail.com?subject=" + oggetto + "&body=" + corpo;
-    }
-
-    [supportoEl, graficaEl, quantitaEl, coloriEl, noteEl].forEach(function (el) {
-      el.addEventListener("input", aggiornaLinkEmailStampa);
-      el.addEventListener("change", aggiornaLinkEmailStampa);
-    });
-    aggiornaLinkEmailStampa();
-
-    copiaBtn.addEventListener("click", function () {
-      const testo = componiMessaggioStampa();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(testo).then(function () {
-          feedbackEl.textContent = "Richiesta copiata! Ora puoi incollarla direttamente su Messenger (cartolibreriailcappellaiomattoq).";
-        }).catch(function () {
-          feedbackEl.textContent = "Seleziona e copia manualmente il testo dal modulo.";
-        });
-      }
-    });
-  })();
-</script>
-html {
-  scroll-behavior: smooth;
-}
-.quick-nav {
-  background: #1F2937;
-  border-bottom: 2px solid #FACC15;
-  padding: 0.65rem 1rem;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.6rem;
-  position: sticky;
-  top: 0;
-  z-index: 50;
-}
-.quick-nav a {
-  background: #111827;
-  color: #FFFFFF;
-  border: 1px solid rgba(250, 204, 21, 0.45);
-  padding: 0.45rem 0.9rem;
-  border-radius: 999px;
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 700;
-}
-.quick-nav a:hover {
-  background: #F16522;
-  color: #FFFFFF;
-  border-color: #F16522;
-}
-<nav class="quick-nav" aria-label="Collegamenti rapidi alle sezioni">
-  <a href="#progettazione-loghi">Progettazione Loghi</a>
-  <a href="#stampa-personalizzazione">Stampa e Personalizzazione</a>
-  <a href="#balloon-edicola">Balloon Art & Edicola</a>
-  <a href="#contatti">Via Pilla 72 • Contatti</a>
-</nav>
+  <!-- 3. SEZIONE BALLOON ART, CARTOLERIA ED EDICOLA -->
+  <section id="balloon-edicola" class="service-section">
+    <div class="service-box border-giallo">
+      <div class="service-header">
+        <span class="badge badge-nero">Feste & Punto Vendita • Pisa</span>
+        <h2>Balloon Art,

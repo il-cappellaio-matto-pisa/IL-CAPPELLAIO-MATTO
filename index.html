@@ -15,7 +15,11 @@
     html {
       scroll-behavior: smooth;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
     body {
       font-family: system-ui, -apple-system, sans-serif;
       background: var(--grigio-chiaro);
@@ -88,9 +92,15 @@
       border: 4px solid var(--giallo);
       margin-bottom: 1rem;
     }
-    .hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-    .hero p { font-size: 1.08rem; max-width: 720px; margin: 0 auto; }
-
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      font-size: 1.08rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
     .overview-grid {
       max-width: 980px;
       margin: 2rem auto 0;
@@ -104,14 +114,21 @@
       border-radius: 12px;
       padding: 1.4rem;
       border-top: 4px solid var(--arancio);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 1rem;
     }
-    .overview-card h2 { font-size: 1.18rem; margin-bottom: 0.4rem; color: var(--nero); }
-    .overview-card p { font-size: 0.95rem; color: #374151; }
+    .overview-card h2 {
+      font-size: 1.18rem;
+      margin-bottom: 0.4rem;
+      color: var(--nero);
+    }
+    .overview-card p {
+      font-size: 0.95rem;
+      color: #374151;
+    }
     .jump-link {
       display: inline-block;
       align-self: flex-start;
@@ -127,7 +144,6 @@
       background: var(--arancio);
       color: var(--bianco);
     }
-
     .service-section {
       max-width: 980px;
       margin: 2.25rem auto;
@@ -291,8 +307,14 @@
       font-size: 0.95rem;
       scroll-margin-top: 64px;
     }
-    footer p { margin-bottom: 0.45rem; }
-    footer a { color: var(--giallo); text-decoration: none; font-weight: 600; }
+    footer p {
+      margin-bottom: 0.45rem;
+    }
+    footer a {
+      color: var(--giallo);
+      text-decoration: none;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -309,7 +331,7 @@
   <nav class="quick-nav" aria-label="Collegamenti rapidi alle sezioni">
     <a href="#progettazione-loghi">Progettazione Loghi</a>
     <a href="#stampa-personalizzazione">Stampa e Personalizzazione</a>
-    <a href="#balloon-edicola">Balloon Art, Cartoleria & Edicola</a>
+    <a href="#balloon-edicola">Balloon Art &amp; Edicola</a>
     <a href="#contatti">Via Pilla 72 • Contatti</a>
   </nav>
 
@@ -319,7 +341,6 @@
     <p>Progettazione grafica loghi, personalizzazione t-shirt, felpe, k-way, tazze e cappellini, allestimenti in palloncini, cartoleria ed edicola a Pisa.</p>
   </section>
 
-  <!-- COLLEGAMENTI RAPIDI DALLE 3 AREE PRINCIPALI -->
   <section class="overview-grid" aria-label="Panoramica servizi">
     <article class="overview-card">
       <div>
@@ -342,11 +363,10 @@
         <h2>Balloon Art, Cartoleria ed Edicola</h2>
         <p>Allestimenti in palloncini per eventi, articoli di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
       </div>
-      <a class="jump-link" href="#balloon-edicola">Vai a Balloon Art & Edicola →</a>
+      <a class="jump-link" href="#balloon-edicola">Vai a Balloon Art &amp; Edicola →</a>
     </article>
   </section>
 
-  <!-- 1. SEZIONE PROGETTAZIONE GRAFICA LOGHI -->
   <section id="progettazione-loghi" class="service-section">
     <div class="service-box">
       <div class="service-header">
@@ -420,11 +440,10 @@
     </div>
   </section>
 
-  <!-- 2. SEZIONE STAMPA E PERSONALIZZAZIONE -->
   <section id="stampa-personalizzazione" class="service-section">
     <div class="service-box border-nero">
       <div class="service-header">
-        <span class="badge badge-arancio">Abbigliamento & Gadget • Via Pilla 72, Pisa</span>
+        <span class="badge badge-arancio">Abbigliamento &amp; Gadget • Via Pilla 72, Pisa</span>
         <h2>Stampa e Personalizzazione</h2>
         <p>Realizziamo personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura per singoli clienti, eventi, squadre, gruppi stadio e attività commerciali.</p>
       </div>
@@ -491,9 +510,91 @@
     </div>
   </section>
 
-  <!-- 3. SEZIONE BALLOON ART, CARTOLERIA ED EDICOLA -->
   <section id="balloon-edicola" class="service-section">
     <div class="service-box border-giallo">
       <div class="service-header">
-        <span class="badge badge-nero">Feste & Punto Vendita • Pisa</span>
-        <h2>Balloon Art,
+        <span class="badge badge-nero">Feste &amp; Punto Vendita • Pisa</span>
+        <h2>Balloon Art, Cartoleria ed Edicola</h2>
+        <p>Allestimenti in palloncini per compleanni, cerimonie, inaugurazioni ed eventi, insieme ai servizi quotidiani di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
+      </div>
+
+      <div class="sub-grid">
+        <div class="sub-card">
+          <h3>Balloon Art &amp; Allestimenti</h3>
+          <p>Composizioni, colonne, archi, numeri e palloncini personalizzati per feste di compleanno, battesimi, lauree e aperture negozi.</p>
+        </div>
+        <div class="sub-card">
+          <h3>Cartoleria</h3>
+          <p>Articoli per la scuola, l'ufficio, il disegno, idee regalo e cancelleria di uso quotidiano.</p>
+        </div>
+        <div class="sub-card">
+          <h3>Edicola &amp; Servizi</h3>
+          <p>Quotidiani, riviste, figurine, pubblicazioni periodiche e punto di riferimento di quartiere in Via Pilla 72.</p>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="servizio-balloon">Servizio richiesto</label>
+          <select id="servizio-balloon">
+            <option value="Allestimento Balloon Art per festa / evento">Allestimento Balloon Art per festa / evento</option>
+            <option value="Palloncini singoli / numeri / composizioni">Palloncini singoli / numeri / composizioni</option>
+            <option value="Inaugurazione attività commerciale">Inaugurazione attività commerciale</option>
+            <option value="Informazioni Cartoleria / Edicola">Informazioni Cartoleria / Edicola</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="data-evento">Data dell'evento o ritiro</label>
+          <input id="data-evento" type="text" placeholder="Es. Sabato prossimo / Data precisa">
+        </div>
+
+        <div class="field">
+          <label for="tema-colori">Tema o colori preferiti</label>
+          <input id="tema-colori" type="text" placeholder="Es. Compleanno 18 anni, arancio/nero/oro">
+        </div>
+
+        <div class="field">
+          <label for="note-balloon">Dettagli richiesta</label>
+          <input id="note-balloon" type="text" placeholder="Es. Arco palloncini, numero, ritiro in negozio...">
+        </div>
+      </div>
+
+      <div class="actions">
+        <a id="btn-email-balloon" class="btn-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20Balloon%20Art%20/%20Cartoleria">Richiedi via Email</a>
+        <button id="btn-copia-balloon" class="btn-nero" type="button">Copia richiesta per Messenger</button>
+        <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+      </div>
+      <div id="balloon-feedback" class="feedback" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <footer id="contatti">
+    <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
+    <p>Via Pilla 72, 56121 Pisa (PI)</p>
+    <p>Tel: <a href="tel:0506161207">050 616 1207</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
+    <p>Facebook / Messenger: <a href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">cartolibreriailcappellaiomattoq</a></p>
+  </footer>
+
+  <script>
+    function copiaTestoNegliAppunti(testo, feedbackEl) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(testo).then(function () {
+          feedbackEl.textContent = "Richiesta copiata! Ora incollala su Messenger (cartolibreriailcappellaiomattoq).";
+        }).catch(function () {
+          fallbackCopia(testo, feedbackEl);
+        });
+      } else {
+        fallbackCopia(testo, feedbackEl);
+      }
+    }
+
+    function fallbackCopia(testo, feedbackEl) {
+      const area = document.createElement("textarea");
+      area.value = testo;
+      document.body.appendChild(area);
+      area.select();
+      try {
+        document.execCommand("copy");
+        feedbackEl.textContent = "Richiesta copiata! Ora incollala su Messenger (cartolibreriailcappellaiomattoq).";
+      } catch (e)

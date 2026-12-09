@@ -85,6 +85,25 @@
       border-top: 5px solid #F16522;
       box-shadow: 0 4px 16px rgba(17, 24, 39, 0.08);
     }
+    .box-giallo {
+      border-top-color: #FACC15;
+    }
+    .badge {
+      display: inline-block;
+      background: #FACC15;
+      color: #111827;
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    .badge-nero {
+      background: #111827;
+      color: #FACC15;
+    }
     .griglia {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -98,40 +117,59 @@
       border-radius: 10px;
       padding: 1rem;
     }
-    .modulo {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
+    .scheda-gialla {
+      border-left-color: #FACC15;
+    }
+    .info-prenotazione {
       background: #FFF7ED;
       border: 1px solid #FDBA74;
       border-radius: 12px;
-      padding: 1.2rem;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.25rem;
     }
-    .campo label {
-      display: block;
-      font-weight: 700;
-      font-size: 0.9rem;
-      margin-bottom: 0.3rem;
-    }
-    .campo input,
-    .campo select,
-    .campo textarea {
-      width: 100%;
-      box-sizing: border-box;
-      padding: 0.6rem 0.7rem;
-      border: 1px solid #D1D5DB;
-      border-radius: 8px;
-      font-family: inherit;
-      font-size: 0.95rem;
-      background: #FFFFFF;
+    .info-prenotazione h3 {
+      margin: 0 0 0.45rem 0;
+      font-size: 1rem;
       color: #111827;
     }
-    .campo-intero { grid-column: 1 / -1; }
+    .info-prenotazione ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      color: #374151;
+      font-size: 0.94rem;
+    }
+    .info-prenotazione li {
+      margin-bottom: 0.25rem;
+    }
     .bottoni {
       display: flex;
       flex-wrap: wrap;
       gap: 0.7rem;
       margin-top: 1.1rem;
+    }
+    .btn-arancio {
+      background: #F16522;
+      color: #FFFFFF;
+      padding: 0.75rem 1.15rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .btn-nero {
+      background: #111827;
+      color: #FFFFFF;
+      padding: 0.75rem 1.15rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-block;
     }
     .btn-giallo {
       background: #FACC15;
@@ -181,51 +219,85 @@
 
   <section id="loghi" class="sezione">
     <div class="box">
+      <span class="badge">Studio Grafico • Pisa</span>
       <h2>Progettazione Grafica Loghi</h2>
-      <p>Realizzazione loghi per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
+      <p>Realizzazione loghi originali e pronti per la stampa su abbigliamento, gadget, insegne e canali social per attività commerciali, gruppi stadio, associazioni sportive e realtà locali.</p>
       <div class="griglia">
-        <div class="scheda"><h3>Attività Commerciali</h3><p>Loghi per negozi, locali, artigiani e realtà commerciali.</p></div>
-        <div class="scheda"><h3>Gruppi Stadio</h3><p>Grafiche per pezze, stendardi, adesivi e maglie con forte leggibilità.</p></div>
+        <div class="scheda"><h3>Attività Commerciali</h3><p>Loghi distintivi per negozi, locali, artigiani e aziende.</p></div>
+        <div class="scheda"><h3>Gruppi Stadio</h3><p>Grafiche d'impatto per pezze, stendardi, adesivi e maglie con forte leggibilità.</p></div>
         <div class="scheda"><h3>Associazioni Sportive</h3><p>Stemmi e loghi per società e squadre su divise, felpe e cappellini.</p></div>
         <div class="scheda"><h3>Realtà Locali</h3><p>Identità visive per eventi, comitati e iniziative a Pisa e dintorni.</p></div>
       </div>
-      <div class="modulo">
-        <div class="campo">
-          <label for="logo-cat">Categoria</label>
-          <select id="logo-cat">
-            <option value="Attività commerciale">Attività commerciale</option>
-            <option value="Gruppo stadio">Gruppo stadio</option>
-            <option value="Associazione sportiva">Associazione sportiva</option>
-            <option value="Realtà locale">Realtà locale</option>
-          </select>
-        </div>
-        <div class="campo"><label for="logo-nome">Nome o scritta</label><input id="logo-nome" type="text" placeholder="Es. Nome attività, gruppo o squadra"></div>
-        <div class="campo"><label for="logo-colori">Colori e stile</label><input id="logo-colori" type="text" placeholder="Es. Arancio/Nero, stile deciso"></div>
-        <div class="campo">
-          <label for="logo-stampa">Abbinamento stampa</label>
-          <select id="logo-stampa">
-            <option value="Solo logo">Solo logo</option>
-            <option value="Logo + T-shirt e Felpe">Logo + T-shirt e Felpe</option>
-            <option value="Logo + K-way, Cappellini e Tazze">Logo + K-way, Cappellini e Tazze</option>
-          </select>
-        </div>
-        <div class="campo campo-intero"><label for="logo-note">Note</label><textarea id="logo-note" rows="2" placeholder="Dettagli aggiuntivi o tempistiche..."></textarea></div>
-      </div>
       <div class="bottoni">
         <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+        <a class="btn-nero" href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">Scrivici su Facebook</a>
       </div>
     </div>
   </section>
 
   <section id="stampa" class="sezione">
     <div class="box">
+      <span class="badge badge-nero">Abbigliamento &amp; Gadget</span>
       <h2>Stampa e Personalizzazione</h2>
-      <p>Personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura.</p>
+      <p>Personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura per singoli clienti, gruppi, squadre ed eventi.</p>
       <div class="griglia">
-        <div class="scheda"><h3>T-shirt e Felpe</h3><p>Capi personalizzati per eventi, gruppi, squadre, compleanni e divise.</p></div>
+        <div class="scheda"><h3>T-shirt e Felpe</h3><p>Capi personalizzati per eventi, gruppi, squadre, compleanni e divise da lavoro.</p></div>
         <div class="scheda"><h3>K-way e Cappellini</h3><p>Capi pratici per trasferte, attività all'aperto, gruppi stadio e società sportive.</p></div>
-        <div class="scheda"><h3>Tazze e Gadget</h3><p>Tazze e gadget personalizzati per regali, ricorrenze e promozioni.</p></div>
+        <div class="scheda"><h3>Tazze e Gadget su Misura</h3><p>Tazze e gadget personalizzati per regali, ricorrenze e promozioni.</p></div>
       </div>
-      <div class="modulo">
-        <div class="campo">
-          <label for="
+      <div class="bottoni">
+        <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+        <a class="btn-nero" href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">Scrivici su Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="balloon" class="sezione">
+    <div class="box box-giallo">
+      <span class="badge">Feste, Eventi &amp; Punto Vendita • Pisa</span>
+      <h2>Balloon Art, Cartoleria ed Edicola</h2>
+      <p>Progettiamo e realizziamo allestimenti in palloncini su misura per ogni ricorrenza, affiancati dai servizi quotidiani di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
+
+      <div class="griglia">
+        <div class="scheda scheda-gialla">
+          <h3>Feste e Compleanni</h3>
+          <p>Numeri giganti, bouquet di palloncini, centrotavola e composizioni personalizzate con nomi, età e colori a tema.</p>
+        </div>
+        <div class="scheda scheda-gialla">
+          <h3>Archi, Colonne e Inaugurazioni</h3>
+          <p>Allestimenti scenografici per ingressi di negozi, aperture commerciali, eventi sportivi e feste in sala o all'aperto.</p>
+        </div>
+        <div class="scheda scheda-gialla">
+          <h3>Cerimonie e Lauree</h3>
+          <p>Composizioni eleganti per battesimi, comunioni, cresime, anniversari, feste di laurea e matrimoni.</p>
+        </div>
+        <div class="scheda scheda-gialla">
+          <h3>Cartoleria ed Edicola</h3>
+          <p>Forniture per scuola e ufficio, cancelleria, idee regalo, quotidiani e riviste nel punto vendita di Via Pilla 72.</p>
+        </div>
+      </div>
+
+      <div class="info-prenotazione">
+        <h3>Come prenotare un allestimento Balloon Art</h3>
+        <ul>
+          <li><strong>Prenota in anticipo:</strong> indicaci la data dell'evento e l'orario di ritiro o allestimento.</li>
+          <li><strong>Scegli colori e tema:</strong> abbiniamo palloncini in lattice, foil, numeri e scritte personalizzate.</li>
+          <li><strong>Ritiro in negozio o allestimento:</strong> passa in Via Pilla 72 oppure contattaci telefonicamente o su Facebook.</li>
+        </ul>
+      </div>
+
+      <div class="bottoni">
+        <a class="btn-arancio" href="tel:0506161207">Chiama 050 616 1207</a>
+        <a class="btn-nero" href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">Contattaci su Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contatti">
+    <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
+    <p>Via Pilla 72, 56121 Pisa (PI)</p>
+    <p>Tel: <a href="tel:0506161207">050 616 1207</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
+    <p>Facebook / Messenger: <a href="https://www.facebook.com/cartolibreriailcappellaiomattoq" target="_blank" rel="noopener">cartolibreriailcappellaiomattoq</a></p>
+  </footer>
+</body>
+</html>

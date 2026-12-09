@@ -653,3 +653,33 @@
     });
   })();
 </script>
+html {
+  scroll-behavior: smooth;
+}
+.quick-nav {
+  background: #1F2937;
+  border-bottom: 2px solid #FACC15;
+  padding: 0.65rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.quick-nav a {
+  background: #111827;
+  color: #FFFFFF;
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.quick-nav a:hover {
+  background: #F16522;
+  color: #FFFFFF;
+  border-color: #F16522;
+}

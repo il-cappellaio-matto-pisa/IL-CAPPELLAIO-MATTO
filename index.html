@@ -391,3 +391,265 @@
     });
   })();
 </script>
+<!-- STILI DEDICATI ALLA SEZIONE STAMPA E PERSONALIZZAZIONE -->
+<style>
+  .stampa-section {
+    max-width: 980px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+  .stampa-box {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 2rem;
+    border-top: 5px solid #111827;
+    box-shadow: 0 6px 24px rgba(17, 24, 39, 0.08);
+  }
+  .stampa-header {
+    margin-bottom: 1.5rem;
+  }
+  .stampa-badge {
+    display: inline-block;
+    background: #F16522;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.5rem;
+  }
+  .stampa-header h2 {
+    font-size: 1.7rem;
+    color: #111827;
+    margin-bottom: 0.4rem;
+  }
+  .stampa-header p {
+    color: #374151;
+  }
+  .stampa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .stampa-item {
+    background: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    border-top: 4px solid #FACC15;
+    border-radius: 10px;
+    padding: 1rem;
+  }
+  .stampa-item h3 {
+    font-size: 1.05rem;
+    color: #111827;
+    margin-bottom: 0.35rem;
+  }
+  .stampa-item p {
+    font-size: 0.92rem;
+    color: #4B5563;
+  }
+  .stampa-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    background: #F9FAFB;
+    border: 1px solid #D1D5DB;
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+  .stampa-field label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #111827;
+    margin-bottom: 0.35rem;
+  }
+  .stampa-field select,
+  .stampa-field input,
+  .stampa-field textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #FFFFFF;
+    color: #111827;
+  }
+  .stampa-field-full {
+    grid-column: 1 / -1;
+  }
+  .stampa-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+  .btn-stampa-arancio {
+    background: #F16522;
+    color: #FFFFFF;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .btn-stampa-nero {
+    background: #111827;
+    color: #FFFFFF;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .btn-stampa-giallo {
+    background: #FACC15;
+    color: #111827;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 0.95rem;
+  }
+  .stampa-feedback {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #111827;
+    min-height: 1.2rem;
+  }
+</style>
+
+<!-- SEZIONE STAMPA E PERSONALIZZAZIONE -->
+<section id="stampa-personalizzazione" class="stampa-section">
+  <div class="stampa-box">
+    <div class="stampa-header">
+      <span class="stampa-badge">Abbigliamento & Gadget • Via Pilla 72, Pisa</span>
+      <h2>Stampa e Personalizzazione</h2>
+      <p>Realizziamo personalizzazioni su t-shirt, felpe, k-way, tazze, cappellini e gadget su misura per singoli clienti, eventi, squadre, gruppi stadio e attività commerciali.</p>
+    </div>
+
+    <div class="stampa-grid">
+      <div class="stampa-item">
+        <h3>T-shirt e Felpe</h3>
+        <p>Ideali per gruppi, eventi, compleanni, divise o promozioni, con grafica o logo stampato sul fronte, sul retro o su entrambi.</p>
+      </div>
+      <div class="stampa-item">
+        <h3>K-way e Cappellini</h3>
+        <p>Capi pratici e resistenti per trasferte, attività all'aperto, gruppi stadio, associazioni sportive e realtà locali.</p>
+      </div>
+      <div class="stampa-item">
+        <h3>Tazze e Gadget su Misura</h3>
+        <p>Tazze personalizzate e gadget dedicati per regali, ricorrenze, eventi o merchandising del punto vendita.</p>
+      </div>
+    </div>
+
+    <div class="stampa-form-grid">
+      <div class="stampa-field">
+        <label for="supporto-stampa">Articolo da personalizzare</label>
+        <select id="supporto-stampa">
+          <option value="T-shirt">T-shirt</option>
+          <option value="Felpe">Felpe</option>
+          <option value="K-way">K-way</option>
+          <option value="Tazze">Tazze</option>
+          <option value="Cappellini">Cappellini</option>
+          <option value="Gadget su misura / assortimento">Gadget su misura / assortimento</option>
+        </select>
+      </div>
+
+      <div class="stampa-field">
+        <label for="stato-grafica">Grafica / Logo</label>
+        <select id="stato-grafica">
+          <option value="Ho già una grafica o un logo">Ho già una grafica o un logo</option>
+          <option value="Da realizzare insieme (progettazione logo)">Da realizzare insieme (progettazione logo)</option>
+          <option value="Solo scritta o idea da impostare">Solo scritta o idea da impostare</option>
+        </select>
+      </div>
+
+      <div class="stampa-field">
+        <label for="quantita-stampa">Quantità indicativa</label>
+        <input id="quantita-stampa" type="text" placeholder="Es. 1 pezzo, 15 maglie, 30 gadget">
+      </div>
+
+      <div class="stampa-field">
+        <label for="colori-capi">Colori capi/gadget e posizione stampa</label>
+        <input id="colori-capi" type="text" placeholder="Es. Nero/Arancio, fronte cuore + schiena">
+      </div>
+
+      <div class="stampa-field stampa-field-full">
+        <label for="note-stampa">Dettagli o scadenza</label>
+        <textarea id="note-stampa" rows="2" placeholder="Indica taglie, data dell'evento o altre indicazioni utili..."></textarea>
+      </div>
+    </div>
+
+    <div class="stampa-actions">
+      <a id="btn-email-stampa" class="btn-stampa-arancio" href="mailto:alessiomagli1972@gmail.com?subject=Richiesta%20stampa%20personalizzata">Richiedi via Email</a>
+      <button id="btn-copia-stampa" class="btn-stampa-nero" type="button">Copia richiesta per Messenger</button>
+      <a class="btn-stampa-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+    </div>
+    <div id="stampa-feedback" class="stampa-feedback" aria-live="polite"></div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const supportoEl = document.getElementById("supporto-stampa");
+    const graficaEl = document.getElementById("stato-grafica");
+    const quantitaEl = document.getElementById("quantita-stampa");
+    const coloriEl = document.getElementById("colori-capi");
+    const noteEl = document.getElementById("note-stampa");
+    const emailBtn = document.getElementById("btn-email-stampa");
+    const copiaBtn = document.getElementById("btn-copia-stampa");
+    const feedbackEl = document.getElementById("stampa-feedback");
+
+    function componiMessaggioStampa() {
+      const supporto = supportoEl.value;
+      const grafica = graficaEl.value;
+      const quantita = quantitaEl.value.trim() || "Da definire";
+      const colori = coloriEl.value.trim() || "Da concordare";
+      const note = noteEl.value.trim() || "Nessuna nota aggiuntiva";
+
+      return (
+        "Ciao! Vorrei un preventivo per stampa e personalizzazione:\n" +
+        "- Articolo: " + supporto + "\n" +
+        "- Grafica / Logo: " + grafica + "\n" +
+        "- Quantità indicativa: " + quantita + "\n" +
+        "- Colori / Posizione: " + colori + "\n" +
+        "- Note / Scadenza: " + note
+      );
+    }
+
+    function aggiornaLinkEmailStampa() {
+      const msg = componiMessaggioStampa();
+      const oggetto = encodeURIComponent("Richiesta Stampa - " + supportoEl.value);
+      const corpo = encodeURIComponent(msg);
+      emailBtn.href = "mailto:alessiomagli1972@gmail.com?subject=" + oggetto + "&body=" + corpo;
+    }
+
+    [supportoEl, graficaEl, quantitaEl, coloriEl, noteEl].forEach(function (el) {
+      el.addEventListener("input", aggiornaLinkEmailStampa);
+      el.addEventListener("change", aggiornaLinkEmailStampa);
+    });
+    aggiornaLinkEmailStampa();
+
+    copiaBtn.addEventListener("click", function () {
+      const testo = componiMessaggioStampa();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(testo).then(function () {
+          feedbackEl.textContent = "Richiesta copiata! Ora puoi incollarla direttamente su Messenger (cartolibreriailcappellaiomattoq).";
+        }).catch(function () {
+          feedbackEl.textContent = "Seleziona e copia manualmente il testo dal modulo.";
+        });
+      }
+    });
+  })();
+</script>

@@ -6,34 +6,203 @@
   <title>Il Cappellaio Matto Pisa | Cartolibreria, Balloon Art &amp; Stampa</title>
   <style>
     html { scroll-behavior: smooth; }
-    body { margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; background: #F9FAFB; color: #111827; line-height: 1.6; }
-    header { background: #111827; color: #FFFFFF; padding: 1rem 1.5rem; display: flex; align-items: center; gap: 1rem; border-bottom: 4px solid #F16522; }
-    .logo-tondo { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: #FFFFFF; border: 2px solid #FACC15; }
-    .barra-rapida { background: #1F2937; border-bottom: 2px solid #FACC15; padding: 0.65rem 1rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; position: sticky; top: 0; z-index: 50; }
-    .barra-rapida a { background: #111827; color: #FFFFFF; border: 1px solid #FACC15; padding: 0.45rem 0.9rem; border-radius: 999px; text-decoration: none; font-size: 0.9rem; font-weight: 700; }
-    .barra-rapida a:hover { background: #F16522; border-color: #F16522; }
-    .hero { background: #F16522; color: #FFFFFF; text-align: center; padding: 2.5rem 1.25rem; }
-    .hero-logo { width: 116px; height: 116px; border-radius: 50%; object-fit: cover; background: #FFFFFF; border: 4px solid #FACC15; margin-bottom: 0.75rem; }
-    .sezione { max-width: 960px; margin: 2rem auto; padding: 0 1rem; scroll-margin-top: 64px; }
-    .box { background: #FFFFFF; border-radius: 14px; padding: 1.75rem; border-top: 5px solid #F16522; box-shadow: 0 4px 16px rgba(17, 24, 39, 0.08); }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #F9FAFB;
+      color: #111827;
+      line-height: 1.6;
+    }
+    header {
+      background: #111827;
+      color: #FFFFFF;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 4px solid #F16522;
+    }
+    .logo-tondo {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #FFFFFF;
+      border: 2px solid #FACC15;
+    }
+    .barra-rapida {
+      background: #1F2937;
+      border-bottom: 2px solid #FACC15;
+      padding: 0.65rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .barra-rapida a {
+      background: #111827;
+      color: #FFFFFF;
+      border: 1px solid #FACC15;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .barra-rapida a:hover {
+      background: #F16522;
+      border-color: #F16522;
+    }
+    .hero {
+      background: #F16522;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 2.5rem 1.25rem;
+    }
+    .hero-logo {
+      width: 116px;
+      height: 116px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #FFFFFF;
+      border: 4px solid #FACC15;
+      margin-bottom: 0.75rem;
+    }
+    .sezione {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      scroll-margin-top: 64px;
+    }
+    .box {
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 1.75rem;
+      border-top: 5px solid #F16522;
+      box-shadow: 0 4px 16px rgba(17, 24, 39, 0.08);
+    }
     .box-nero { border-top-color: #111827; }
     .box-giallo { border-top-color: #FACC15; }
-    .badge { display: inline-block; background: #FACC15; color: #111827; font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.25rem 0.7rem; border-radius: 999px; margin-bottom: 0.5rem; }
+    .badge {
+      display: inline-block;
+      background: #FACC15;
+      color: #111827;
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
     .badge-arancio { background: #F16522; color: #FFFFFF; }
     .badge-nero { background: #111827; color: #FACC15; }
-    .griglia { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 1.25rem 0 1.5rem 0; }
-    .scheda { background: #F9FAFB; border: 1px solid #E5E7EB; border-left: 4px solid #F16522; border-radius: 10px; padding: 1rem; }
+    .griglia {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0 1.5rem 0;
+    }
+    .scheda {
+      background: #F9FAFB;
+      border: 1px solid #E5E7EB;
+      border-left: 4px solid #F16522;
+      border-radius: 10px;
+      padding: 1rem;
+    }
     .scheda-gialla { border-left-color: #FACC15; }
-    .modulo { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; background: #FFF7ED; border: 1px solid #FDBA74; border-radius: 12px; padding: 1.2rem; }
+    .modulo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      background: #FFF7ED;
+      border: 1px solid #FDBA74;
+      border-radius: 12px;
+      padding: 1.2rem;
+    }
     .modulo-neutro { background: #F9FAFB; border-color: #D1D5DB; }
-    .campo label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.3rem; }
-    .campo input, .campo select, .campo textarea { width: 100%; box-sizing: border-box; padding: 0.6rem 0.7rem; border: 1px solid #D1D5DB; border-radius: 8px; font-family: inherit; font-size: 0.95rem; background: #FFFFFF; color: #111827; }
+    .campo label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+    }
+    .campo input,
+    .campo select,
+    .campo textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 0.6rem 0.7rem;
+      border: 1px solid #D1D5DB;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #FFFFFF;
+      color: #111827;
+    }
     .campo-intero { grid-column: 1 / -1; }
-    .bottoni { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.1rem; }
-    .btn-arancio { background: #F16522; color: #FFFFFF; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; display: inline-block; }
-    .btn-nero { background: #111827; color: #FFFFFF; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; display: inline-block; }
-    .btn-giallo { background: #FACC15; color: #111827; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; display: inline-block; }
-    footer { background: #111827; color: #FFFFFF; text-align: center; padding: 2rem 1rem; margin-top: 2.5rem; border-top: 4px solid #F16522; scroll-margin-top: 64px; }
+    .bottoni {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1.1rem;
+    }
+    .btn-arancio {
+      background: #F16522;
+      color: #FFFFFF;
+      padding: 0.75rem 1.15rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .btn-nero {
+      background: #111827;
+      color: #FFFFFF;
+      padding: 0.75rem 1.15rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .btn-giallo {
+      background: #FACC15;
+      color: #111827;
+      padding: 0.75rem 1.15rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .esito {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #111827;
+      min-height: 1.2rem;
+    }
+    footer {
+      background: #111827;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2.5rem;
+      border-top: 4px solid #F16522;
+      scroll-margin-top: 64px;
+    }
     footer a { color: #FACC15; text-decoration: none; font-weight: 600; }
   </style>
 </head>
@@ -74,7 +243,7 @@
         <div class="campo">
           <label for="logo-cat">Categoria del logo</label>
           <select id="logo-cat">
-            <option value="Attività commerciale">Attività commerciale</option>
+            <option value="Attività commerciale" selected>Attività commerciale</option>
             <option value="Gruppo stadio">Gruppo stadio</option>
             <option value="Associazione sportiva">Associazione sportiva</option>
             <option value="Realtà locale">Realtà locale / evento</option>
@@ -83,20 +252,22 @@
         <div class="campo">
           <label for="logo-stampa">Abbinamento stampa / gadget</label>
           <select id="logo-stampa">
-            <option value="Solo progettazione logo">Solo progettazione logo</option>
+            <option value="Solo progettazione logo" selected>Solo progettazione logo</option>
             <option value="Logo + T-shirt e Felpe">Logo + T-shirt e Felpe</option>
             <option value="Logo + K-way, Cappellini e Tazze">Logo + K-way, Cappellini e Tazze</option>
             <option value="Pacchetto completo">Pacchetto completo logo + capi/gadget</option>
           </select>
         </div>
-        <div class="campo"><label for="logo-nome">Nome o scritta nel logo</label><input id="logo-nome" type="text" placeholder="Es. Curva Nord / ASD / Nome attività"></div>
-        <div class="campo"><label for="logo-colori">Colori e stile desiderati</label><input id="logo-colori" type="text" placeholder="Es. Arancio/Nero, stile classico o moderno"></div>
+        <div class="campo"><label for="logo-nome">Nome o scritta nel logo</label><input id="logo-nome" type="text" value="forza pisa" placeholder="Es. Curva Nord / ASD / Nome attività"></div>
+        <div class="campo"><label for="logo-colori">Colori e stile desiderati</label><input id="logo-colori" type="text" value="nero blu" placeholder="Es. Arancio/Nero, stile classico o moderno"></div>
         <div class="campo campo-intero"><label for="logo-note">Note o dettagli aggiuntivi</label><textarea id="logo-note" rows="2" placeholder="Simboli, quantità orientative di capi o tempistiche..."></textarea></div>
       </div>
       <div class="bottoni">
+        <button id="btn-messenger-logo" class="btn-arancio" type="button">Invia su Messenger</button>
         <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Contattaci su Facebook</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
       </div>
+      <div id="esito-logo" class="esito" aria-live="polite"></div>
     </div>
   </section>
 
@@ -135,9 +306,11 @@
         <div class="campo campo-intero"><label for="stampa-note">Dettagli o scadenza</label><textarea id="stampa-note" rows="2" placeholder="Taglie, data dell'evento o altre indicazioni utili..."></textarea></div>
       </div>
       <div class="bottoni">
+        <button id="btn-messenger-stampa" class="btn-arancio" type="button">Invia su Messenger</button>
         <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Contattaci su Facebook</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
       </div>
+      <div id="esito-stampa" class="esito" aria-live="polite"></div>
     </div>
   </section>
 
@@ -167,9 +340,11 @@
         <div class="campo"><label for="balloon-note">Dettagli richiesta</label><input id="balloon-note" type="text" placeholder="Es. Arco palloncini, numero, ritiro in negozio..."></div>
       </div>
       <div class="bottoni">
-        <a class="btn-arancio" href="tel:0506161207">Chiama 050 616 1207</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Contattaci su Facebook</a>
+        <button id="btn-messenger-balloon" class="btn-arancio" type="button">Invia su Messenger</button>
+        <a class="btn-giallo" href="tel:0506161207">Chiama 050 616 1207</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
       </div>
+      <div id="esito-balloon" class="esito" aria-live="polite"></div>
     </div>
   </section>
 
@@ -179,5 +354,82 @@
     <p>Tel: <a href="tel:0506161207">050 616 1207</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
     <p>Facebook / Messenger: <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">ilcappellaiomattopisa</a></p>
   </footer>
+
+  <script>
+    var MESSENGER_URL = "https://m.me/ilcappellaiomattopisa";
+
+    function inviaSuMessenger(testo, esitoEl) {
+      var finestra = window.open(MESSENGER_URL, "_blank", "noopener");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(testo).then(function () {
+          esitoEl.textContent = "Riepilogo copiato e chat Messenger aperta: incolla il messaggio con Incolla (Ctrl+V) e invia.";
+        }, function () {
+          esitoEl.textContent = finestra
+            ? "Chat Messenger aperta: copia e incolla qui sotto il riepilogo della richiesta."
+            : "Apri https://m.me/ilcappellaiomattopisa e incolla il riepilogo della richiesta.";
+        });
+      } else {
+        esitoEl.textContent = "Chat Messenger aperta: copia e incolla il riepilogo della richiesta.";
+      }
+    }
+
+    (function () {
+      var cat = document.getElementById("logo-cat");
+      var stampa = document.getElementById("logo-stampa");
+      var nome = document.getElementById("logo-nome");
+      var colori = document.getElementById("logo-colori");
+      var note = document.getElementById("logo-note");
+      var btn = document.getElementById("btn-messenger-logo");
+      var esito = document.getElementById("esito-logo");
+
+      btn.addEventListener("click", function () {
+        var msg = "Ciao! Vorrei informazioni per la progettazione di un logo:\n"
+          + "- Categoria: " + cat.value + "\n"
+          + "- Nome / Scritta: " + (nome.value.trim() || "Da definire") + "\n"
+          + "- Colori / Stile: " + (colori.value.trim() || "Da concordare") + "\n"
+          + "- Abbinamento: " + stampa.value + "\n"
+          + "- Note: " + (note.value.trim() || "Nessuna nota aggiuntiva");
+        inviaSuMessenger(msg, esito);
+      });
+    })();
+
+    (function () {
+      var art = document.getElementById("stampa-articolo");
+      var graf = document.getElementById("stampa-grafica");
+      var qta = document.getElementById("stampa-qta");
+      var det = document.getElementById("stampa-dettagli");
+      var note = document.getElementById("stampa-note");
+      var btn = document.getElementById("btn-messenger-stampa");
+      var esito = document.getElementById("esito-stampa");
+
+      btn.addEventListener("click", function () {
+        var msg = "Ciao! Vorrei un preventivo per stampa e personalizzazione:\n"
+          + "- Articolo: " + art.value + "\n"
+          + "- Grafica / Logo: " + graf.value + "\n"
+          + "- Quantità indicativa: " + (qta.value.trim() || "Da definire") + "\n"
+          + "- Colori / Posizione: " + (det.value.trim() || "Da concordare") + "\n"
+          + "- Note / Scadenza: " + (note.value.trim() || "Nessuna nota aggiuntiva");
+        inviaSuMessenger(msg, esito);
+      });
+    })();
+
+    (function () {
+      var srv = document.getElementById("balloon-servizio");
+      var data = document.getElementById("balloon-data");
+      var col = document.getElementById("balloon-colori");
+      var note = document.getElementById("balloon-note");
+      var btn = document.getElementById("btn-messenger-balloon");
+      var esito = document.getElementById("esito-balloon");
+
+      btn.addEventListener("click", function () {
+        var msg = "Ciao! Vorrei informazioni su Balloon Art / Cartoleria / Edicola:\n"
+          + "- Servizio: " + srv.value + "\n"
+          + "- Data evento / ritiro: " + (data.value.trim() || "Da definire") + "\n"
+          + "- Tema / Colori: " + (col.value.trim() || "Da concordare") + "\n"
+          + "- Dettagli: " + (note.value.trim() || "Nessun dettaglio aggiuntivo");
+        inviaSuMessenger(msg, esito);
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -27,7 +27,8 @@
     .scheda { background: #F9FAFB; border: 1px solid #E5E7EB; border-left: 4px solid #F16522; border-radius: 10px; padding: 1rem; }
     .scheda-gialla { border-left-color: #FACC15; }
     .galleria-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.1rem; margin-top: 1.25rem; }
-    .foto-card { background: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .foto-card { background: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; cursor: zoom-in; transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; }
+    .foto-card:hover, .foto-card:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(17, 24, 39, 0.14); border-color: #F16522; outline: none; }
     .foto-card img { width: 100%; height: 210px; object-fit: cover; display: block; background: #111827; }
     .foto-corpo { padding: 0.95rem 1rem; }
     .foto-tag { display: inline-block; background: #111827; color: #FACC15; font-size: 0.74rem; font-weight: 700; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 999px; margin-bottom: 0.4rem; }
@@ -54,6 +55,14 @@
     .orari-lista { list-style: none; padding: 0; margin: 0.4rem auto 0 auto; max-width: 420px; text-align: left; font-size: 0.92rem; color: #F9FAFB; }
     .orari-lista li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.25rem 0; border-bottom: 1px solid #374151; }
     .orari-lista li:last-child { border-bottom: none; }
+    .lightbox { display: none; position: fixed; inset: 0; background: rgba(17, 24, 39, 0.88); z-index: 200; align-items: center; justify-content: center; padding: 1rem; }
+    .lightbox.aperta { display: flex; }
+    .lightbox-box { position: relative; max-width: 780px; width: 100%; background: #111827; color: #FFFFFF; border: 2px solid #FACC15; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45); }
+    .lightbox-box img { width: 100%; max-height: 68vh; object-fit: contain; display: block; background: #030712; }
+    .lightbox-info { padding: 1rem 1.2rem; }
+    .lightbox-info h3 { margin: 0.25rem 0; font-size: 1.1rem; color: #FFFFFF; }
+    .lightbox-info p { margin: 0; font-size: 0.92rem; color: #D1D5DB; }
+    .lightbox-chiudi { position: absolute; top: 0.65rem; right: 0.65rem; background: #F16522; color: #FFFFFF; border: none; border-radius: 8px; width: 36px; height: 36px; font-size: 1.2rem; font-weight: 700; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -208,9 +217,9 @@
     <div class="box">
       <span class="badge">Portfolio • Lavori Svolti</span>
       <h2>Galleria Lavori Svolti</h2>
-      <p>Una raccolta di esempi reali tra progettazione grafica loghi e allestimenti in palloncini realizzati a Pisa.</p>
+      <p>Passa sopra una foto (o toccala) per aprirla in anteprima ingrandita e leggere i dettagli del lavoro.</p>
       <div class="galleria-grid">
-        <article class="foto-card">
+        <article class="foto-card" tabindex="0" role="button" aria-label="Apri anteprima A Way of Life – Pisa">
           <img src="fotologo-2.jpg.jpg" alt="Logo tondo A Way of Life Arena Garibaldi Stadio Romeo Anconetani">
           <div class="foto-corpo">
             <span class="foto-tag">Loghi &amp; Stampa</span>
@@ -219,7 +228,7 @@
           </div>
         </article>
 
-        <article class="foto-card">
+        <article class="foto-card" tabindex="0" role="button" aria-label="Apri anteprima Allestimento 18 Anni">
           <img src="fotoballoon-2.jpg.jpg" alt="Allestimento in palloncini verde acqua e argento per 18 anni con arco e festoni">
           <div class="foto-corpo">
             <span class="foto-tag">Balloon Art</span>
@@ -228,7 +237,7 @@
           </div>
         </article>
 
-        <article class="foto-card">
+        <article class="foto-card" tabindex="0" role="button" aria-label="Apri anteprima Composizione Palloncini">
           <img src="fotoballoon-3.jpg.jpg" alt="Allestimento Balloon Art personalizzato Il Cappellaio Matto Pisa">
           <div class="foto-corpo">
             <span class="foto-tag">Balloon Art</span>
@@ -237,7 +246,7 @@
           </div>
         </article>
 
-        <article class="foto-card">
+        <article class="foto-card" tabindex="0" role="button" aria-label="Apri anteprima Allestimento Eventi">
           <img src="fotoballoon-4.jpg.jpg" alt="Creazione in palloncini su misura Il Cappellaio Matto Pisa">
           <div class="foto-corpo">
             <span class="foto-tag">Balloon Art</span>
@@ -253,6 +262,18 @@
       </div>
     </div>
   </section>
+
+  <div id="lightbox-galleria" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-titolo">
+    <div id="lightbox-box" class="lightbox-box">
+      <button type="button" id="lb-chiudi" class="lightbox-chiudi" aria-label="Chiudi anteprima">&times;</button>
+      <img id="lb-img" src="" alt="">
+      <div class="lightbox-info">
+        <span id="lb-tag" class="foto-tag"></span>
+        <h3 id="lb-titolo"></h3>
+        <p id="lb-desc"></p>
+      </div>
+    </div>
+  </div>
 
   <footer id="contatti">
     <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
@@ -273,4 +294,209 @@
       <h3>Orari di Apertura</h3>
       <ul class="orari-lista">
         <li><span>Lunedì – Venerdì</span><span>07:30–12:00 • 16:00–19:00</span></li>
-        <li><span>Sabato</span><span>07:30–
+        <li><span>Sabato</span><span>07:30–12:00</span></li>
+        <li><span>Domenica</span><span>Chiuso</span></li>
+      </ul>
+      <div class="bottoni bottoni-centro">
+        <a class="btn-giallo" href="https://maps.google.com/?q=Via+Leopoldo+Pilla+72+56121+Pisa+PI" target="_blank" rel="noopener">Apri Via Leopoldo Pilla 72 su Google Maps</a>
+        <a class="btn-arancio" href="https://www.instagram.com/cartolibreriailcappellaiomatto/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn-giallo" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var CELLULARE_NEGOZIO = "393922898913";
+
+    function creaUrlWhatsApp(testo) {
+      return "https://api.whatsapp.com/send?phone=" + CELLULARE_NEGOZIO + "&text=" + encodeURIComponent(testo);
+    }
+
+    function collegaPulsanteWhatsApp(btnId, esitoId, campi, costruisciTesto) {
+      var btn = document.getElementById(btnId);
+      var esito = document.getElementById(esitoId);
+      if (!btn) return;
+
+      function aggiorna() {
+        btn.href = creaUrlWhatsApp(costruisciTesto());
+      }
+
+      aggiorna();
+
+      for (var i = 0; i < campi.length; i++) {
+        if (!campi[i]) continue;
+        campi[i].addEventListener("input", aggiorna);
+        campi[i].addEventListener("change", aggiorna);
+      }
+
+      btn.addEventListener("click", function () {
+        aggiorna();
+        if (esito) {
+          esito.textContent = "Testo pronto su WhatsApp: se non compare già nella chat, incollalo o tocca Invia.";
+        }
+      });
+    }
+
+    (function () {
+      var cat = document.getElementById("logo-cat"),
+          stampa = document.getElementById("logo-stampa"),
+          nome = document.getElementById("logo-nome"),
+          colori = document.getElementById("logo-colori"),
+          note = document.getElementById("logo-note");
+
+      collegaPulsanteWhatsApp("btn-whatsapp-logo", "esito-logo", [cat, stampa, nome, colori, note], function () {
+        return "Ciao! Vorrei informazioni per la progettazione di un logo:\n" +
+          "- Categoria: " + cat.value + "\n" +
+          "- Nome / Scritta: " + (nome.value.trim() || "Da definire") + "\n" +
+          "- Colori / Stile: " + (colori.value.trim() || "Da concordare") + "\n" +
+          "- Abbinamento: " + stampa.value + "\n" +
+          "- Note: " + (note.value.trim() || "Nessuna nota aggiuntiva");
+      });
+    })();
+
+    (function () {
+      var art = document.getElementById("stampa-articolo"),
+          graf = document.getElementById("stampa-grafica"),
+          qta = document.getElementById("stampa-qta"),
+          det = document.getElementById("stampa-dettagli"),
+          note = document.getElementById("stampa-note");
+
+      collegaPulsanteWhatsApp("btn-whatsapp-stampa", "esito-stampa", [art, graf, qta, det, note], function () {
+        return "Ciao! Vorrei un preventivo per stampa e personalizzazione:\n" +
+          "- Articolo: " + art.value + "\n" +
+          "- Grafica / Logo: " + graf.value + "\n" +
+          "- Quantità indicativa: " + (qta.value.trim() || "Da definire") + "\n" +
+          "- Colori / Posizione: " + (det.value.trim() || "Da concordare") + "\n" +
+          "- Note / Scadenza: " + (note.value.trim() || "Nessuna nota aggiuntiva");
+      });
+    })();
+
+    (function () {
+      var srv = document.getElementById("balloon-servizio"),
+          data = document.getElementById("balloon-data"),
+          col = document.getElementById("balloon-colori"),
+          note = document.getElementById("balloon-note");
+
+      collegaPulsanteWhatsApp("btn-whatsapp-balloon", "esito-balloon", [srv, data, col, note], function () {
+        return "Ciao! Vorrei informazioni su Balloon Art / Cartoleria / Edicola:\n" +
+          "- Servizio: " + srv.value + "\n" +
+          "- Data evento / ritiro: " + (data.value.trim() || "Da definire") + "\n" +
+          "- Tema / Colori: " + (col.value.trim() || "Da concordare") + "\n" +
+          "- Dettagli: " + (note.value.trim() || "Nessun dettaglio aggiuntivo");
+      });
+    })();
+
+    (function () {
+      var btnEmail = document.getElementById("btn-copia-email");
+      var esitoEmail = document.getElementById("esito-email");
+      var indirizzo = "alessiomagli1972@gmail.com";
+
+      if (!btnEmail) return;
+      btnEmail.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(indirizzo).then(function () {
+            if (esitoEmail) esitoEmail.textContent = "Indirizzo " + indirizzo + " copiato negli appunti.";
+          }).catch(function () {
+            if (esitoEmail) esitoEmail.textContent = "Email: " + indirizzo;
+          });
+        } else if (esitoEmail) {
+          esitoEmail.textContent = "Email: " + indirizzo;
+        }
+      });
+    })();
+
+    (function () {
+      var cards = document.querySelectorAll(".foto-card");
+      var lightbox = document.getElementById("lightbox-galleria");
+      var lbBox = document.getElementById("lightbox-box");
+      var lbImg = document.getElementById("lb-img");
+      var lbTag = document.getElementById("lb-tag");
+      var lbTitolo = document.getElementById("lb-titolo");
+      var lbDesc = document.getElementById("lb-desc");
+      var lbChiudi = document.getElementById("lb-chiudi");
+      var timerApri = null;
+      var timerChiudi = null;
+
+      if (!lightbox || !cards.length) return;
+
+      function apriDaCard(card) {
+        var img = card.querySelector("img");
+        var tag = card.querySelector(".foto-tag");
+        var titolo = card.querySelector("h3");
+        var desc = card.querySelector("p");
+        if (!img) return;
+
+        clearTimeout(timerChiudi);
+        lbImg.src = img.getAttribute("src");
+        lbImg.alt = img.getAttribute("alt") || "";
+        lbTag.textContent = tag ? tag.textContent : "";
+        lbTitolo.textContent = titolo ? titolo.textContent : "";
+        lbDesc.textContent = desc ? desc.textContent : "";
+        lightbox.classList.add("aperta");
+      }
+
+      function chiudiLightbox() {
+        clearTimeout(timerApri);
+        lightbox.classList.remove("aperta");
+      }
+
+      for (var i = 0; i < cards.length; i++) {
+        (function (card) {
+          card.addEventListener("mouseenter", function () {
+            clearTimeout(timerChiudi);
+            clearTimeout(timerApri);
+            timerApri = setTimeout(function () {
+              apriDaCard(card);
+            }, 180);
+          });
+
+          card.addEventListener("mouseleave", function () {
+            clearTimeout(timerApri);
+            timerChiudi = setTimeout(function () {
+              if (!lbBox.matches(":hover")) {
+                chiudiLightbox();
+              }
+            }, 160);
+          });
+
+          card.addEventListener("click", function () {
+            apriDaCard(card);
+          });
+
+          card.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              apriDaCard(card);
+            }
+          });
+        })(cards[i]);
+      }
+
+      if (lbBox) {
+        lbBox.addEventListener("mouseleave", function () {
+          timerChiudi = setTimeout(chiudiLightbox, 160);
+        });
+        lbBox.addEventListener("mouseenter", function () {
+          clearTimeout(timerChiudi);
+        });
+      }
+
+      if (lbChiudi) {
+        lbChiudi.addEventListener("click", chiudiLightbox);
+      }
+
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) {
+          chiudiLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          chiudiLightbox();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

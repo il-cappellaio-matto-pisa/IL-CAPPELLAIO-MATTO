@@ -6,8 +6,6 @@
   <title>Il Cappellaio Matto Pisa | Cartolibreria, Balloon Art &amp; Stampa</title>
   <meta name="description" content="Cartolibreria, edicola, balloon art per feste ed eventi, progettazione loghi e stampa personalizzata su t-shirt, felpe, k-way, tazze e cappellini in Via Leopoldo Pilla 72 a Pisa.">
   <meta name="robots" content="index, follow">
-  <!-- Opzionale: se usi la verifica Tag HTML di Google Search Console, sostituisci il valore qui sotto -->
-  <!-- <meta name="google-site-verification" content="INSERISCI_QUI_IL_CODICE_TAG_HTML"> -->
   <link rel="canonical" href="https://il-cappellaio-matto-pisa.github.io/IL-CAPPELLAIO-MATTO/">
   <link rel="icon" type="image/jpeg" href="logo-cappellaio.jpg">
 
@@ -78,7 +76,7 @@
       --border: #e5e7eb;
     }
 
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
@@ -89,7 +87,6 @@
       line-height: 1.6;
     }
 
-    /* Header & Navigazione */
     header {
       background: var(--dark);
       color: #ffffff;
@@ -104,3 +101,438 @@
       padding: 0.85rem 1.25rem;
       display: flex;
       align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      background: #fff;
+    }
+    .brand-text strong {
+      display: block;
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+    }
+    .brand-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: #d1d5db;
+    }
+    nav {
+      display: flex;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #f3f4f6;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+
+    .hero {
+      background: linear-gradient(135deg, #111827 0%, #1f2937 55%, #7c2d12 100%);
+      color: #ffffff;
+      padding: 4rem 1.25rem 3.5rem;
+      text-align: center;
+    }
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(250, 204, 21, 0.16);
+      color: var(--accent);
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.9rem, 4vw, 2.85rem);
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0 auto 1.75rem;
+      max-width: 660px;
+      color: #e5e7eb;
+      font-size: 1.05rem;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.15s, background 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-whatsapp { background: #16a34a; color: #ffffff; }
+    .btn-whatsapp:hover { background: #15803d; }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.18); }
+
+    section { padding: 3.5rem 1.25rem; }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.5rem;
+    }
+    .section-header h2 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      color: var(--dark);
+    }
+    .section-header p { margin: 0; color: var(--muted); }
+
+    .grid-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.35rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 14px rgba(17, 24, 39, 0.04);
+    }
+    .card-icon {
+      font-size: 1.85rem;
+      margin-bottom: 0.65rem;
+      display: inline-block;
+    }
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.15rem;
+      color: var(--dark);
+    }
+    .card p { margin: 0; color: var(--text); font-size: 0.94rem; }
+
+    .gallery-section {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .grid-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+    .gallery-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      background: #e5e7eb;
+    }
+    .gallery-caption { padding: 0.95rem 1rem; }
+    .gallery-caption strong {
+      display: block;
+      font-size: 0.98rem;
+      margin-bottom: 0.25rem;
+      color: var(--dark);
+    }
+    .gallery-caption span {
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      align-items: stretch;
+    }
+    .info-list {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0;
+    }
+    .info-list li {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .info-list li:last-child { border-bottom: none; }
+    .info-list a {
+      color: var(--primary-dark);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .info-list a:hover { text-decoration: underline; }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.75rem;
+      font-size: 0.94rem;
+    }
+    .hours-table td {
+      padding: 0.6rem 0.25rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--dark);
+    }
+    .hours-table tr:last-child td { border-bottom: none; }
+
+    .map-box {
+      margin-top: 1.5rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(17, 24, 39, 0.04);
+    }
+    .map-box iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      display: block;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #d1d5db;
+      text-align: center;
+      padding: 2rem 1.25rem;
+      font-size: 0.88rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: #16a34a;
+      color: #ffffff;
+      padding: 0.75rem 1.1rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      z-index: 99;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .whatsapp-float:hover { background: #15803d; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <img src="logo-cappellaio.jpg" alt="Logo Il Cappellaio Matto Pisa">
+        <div class="brand-text">
+          <strong>Il Cappellaio Matto</strong>
+          <span>Cartolibreria • Balloon Art • Edicola • Pisa</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#servizi">Servizi</a>
+        <a href="#galleria">Lavori</a>
+        <a href="#orari">Orari</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="badge">Via Leopoldo Pilla, 72 • Pisa</span>
+        <h1>Creatività, Stampa Personalizzata e Balloon Art a Pisa</h1>
+        <p>Dalla progettazione grafica di loghi e stampa su t-shirt, felpe, k-way, tazze e cappellini agli allestimenti di palloncini per feste ed eventi, fino a cartoleria ed edicola.</p>
+        <div class="hero-actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/393770800865?text=Ciao%20Il%20Cappellaio%20Matto%2C%20vorrei%20informazioni%20su%20un%20lavoro%20personalizzato" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          <a class="btn btn-primary" href="tel:+393770800865">Chiama: 377 080 0865</a>
+          <a class="btn btn-outline" href="#galleria">Guarda i nostri lavori</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servizi">
+      <div class="container">
+        <div class="section-header">
+          <h2>I Nostri Servizi</h2>
+          <p>Soluzioni su misura per privati, feste, associazioni, squadre e attività locali a Pisa.</p>
+        </div>
+        <div class="grid-services">
+          <div class="card">
+            <span class="card-icon">👕</span>
+            <h3>Stampa Personalizzata</h3>
+            <p>Personalizzazione con grafiche, scritte e loghi su t-shirt, felpe, k-way, cappellini, tazze e idee regalo per eventi, aziende e gruppi.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🎨</span>
+            <h3>Progettazione Loghi &amp; Grafica</h3>
+            <p>Creazione e adattamento loghi per attività commerciali, associazioni e squadre, pronti per stampa su abbigliamento, gadget e coordinati.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🎈</span>
+            <h3>Balloon Art &amp; Feste</h3>
+            <p>Composizioni, colonne, numeri, palloncini ad elio e allestimenti per compleanni, lauree, battesimi, cerimonie e inaugurazioni.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">📚</span>
+            <h3>Cartolibreria &amp; Edicola</h3>
+            <p>Articoli per scuola e ufficio, cancelleria, biglietti augurali, giornali, riviste e idee regalo sempre disponibili in negozio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galleria" class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Alcuni Nostri Lavori</h2>
+          <p>Realizzazioni di grafica, stampa su abbigliamento e allestimenti balloon art.</p>
+        </div>
+        <div class="grid-gallery">
+          <div class="gallery-item">
+            <img src="logo-cappellaio.jpg" alt="Logo Cartolibreria Balloon Art Il Cappellaio Matto Pisa" loading="lazy">
+            <div class="gallery-caption">
+              <strong>Il Cappellaio Matto Pisa</strong>
+              <span>Cartolibreria, Edicola, Stampa e Balloon Art in Via Leopoldo Pilla 72.</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="fotoballoon-2.jpg.jpg" alt="Allestimenti balloon art e palloncini per feste a Pisa" loading="lazy">
+            <div class="gallery-caption">
+              <strong>Allestimenti Balloon Art</strong>
+              <span>Composizioni di palloncini per compleanni, lauree e cerimonie.</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="fotoballoon-3.jpg.jpg" alt="Decorazioni con palloncini ed eventi a Pisa" loading="lazy">
+            <div class="gallery-caption">
+              <strong>Feste ed Eventi</strong>
+              <span>Allestimenti personalizzati per ricorrenze e inaugurazioni.</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="fotologo-2.jpg.jpg" alt="Progettazione grafica, loghi e stampa personalizzata a Pisa" loading="lazy">
+            <div class="gallery-caption">
+              <strong>Loghi &amp; Grafica Personalizzata</strong>
+              <span>Studio grafico e personalizzazioni per attività, eventi e regali.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="orari">
+      <div class="container">
+        <div class="section-header">
+          <h2>Orari e Contatti</h2>
+          <p>Passa a trovarci in negozio a Pisa oppure contattaci per preventivi e ordini personalizzati.</p>
+        </div>
+
+        <div class="contact-grid" id="contatti">
+          <div class="card">
+            <h3>Dove Siamo &amp; Recapiti</h3>
+            <ul class="info-list">
+              <li><strong>Indirizzo:</strong> Via Leopoldo Pilla, 72 – 56121 Pisa (PI)</li>
+              <li><strong>Telefono / WhatsApp:</strong> <a href="tel:+393770800865">+39 377 080 0865</a></li>
+              <li><strong>Email:</strong> <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></li>
+              <li><strong>Facebook:</strong> <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">@ilcappellaiomattopisa</a></li>
+              <li><strong>Instagram:</strong> <a href="https://www.instagram.com/cartolibreriailcappellaiomatto/" target="_blank" rel="noopener">@cartolibreriailcappellaiomatto</a></li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Orari di Apertura</h3>
+            <table class="hours-table">
+              <tr>
+                <td>Lunedì – Venerdì</td>
+                <td>07:30 – 12:00 / 16:00 – 19:00</td>
+              </tr>
+              <tr>
+                <td>Sabato</td>
+                <td>07:30 – 12:00</td>
+              </tr>
+              <tr>
+                <td>Domenica</td>
+                <td>Chiuso</td>
+              </tr>
+            </table>
+            <p style="margin-top: 1rem; font-size: 0.88rem; color: var(--muted);">
+              Per richieste urgenti di stampa personalizzata o allestimenti balloon art puoi scriverci direttamente su WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-box">
+          <iframe
+            title="Mappa Il Cappellaio Matto Via Leopoldo Pilla 72 Pisa"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=10.3915%2C43.7025%2C10.4055%2C43.7115&amp;layer=mapnik&amp;marker=43.7070%2C10.3985"
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong> • Via Leopoldo Pilla, 72 – Pisa</p>
+    <p>Tel. <a href="tel:+393770800865">+39 377 080 0865</a> • <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Facebook</a> • <a href="https://www.instagram.com/cartolibreriailcappellaiomatto/" target="_blank" rel="noopener">Instagram</a></p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/393770800865?text=Ciao%20Il%20Cappellaio%20Matto%2C%20vorrei%20un%20preventivo" target="_blank" rel="noopener">
+    💬 WhatsApp
+  </a>
+
+</body>
+</html>

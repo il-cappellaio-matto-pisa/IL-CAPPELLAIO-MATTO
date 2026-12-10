@@ -12,6 +12,8 @@
     .barra-rapida { background: #1F2937; border-bottom: 2px solid #FACC15; padding: 0.65rem 1rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; position: sticky; top: 0; z-index: 50; }
     .barra-rapida a { background: #111827; color: #FFFFFF; border: 1px solid #FACC15; padding: 0.45rem 0.9rem; border-radius: 999px; text-decoration: none; font-size: 0.9rem; font-weight: 700; }
     .barra-rapida a:hover { background: #F16522; border-color: #F16522; }
+    .barra-rapida a.link-social { background: #F16522; border-color: #F16522; color: #FFFFFF; }
+    .barra-rapida a.link-social:hover { background: #FACC15; border-color: #FACC15; color: #111827; }
     .hero { background: #F16522; color: #FFFFFF; text-align: center; padding: 2.5rem 1.25rem; }
     .hero-logo { width: 116px; height: 116px; border-radius: 50%; object-fit: cover; background: #FFFFFF; border: 4px solid #FACC15; margin-bottom: 0.75rem; }
     .sezione { max-width: 960px; margin: 2rem auto; padding: 0 1rem; scroll-margin-top: 64px; }
@@ -41,9 +43,12 @@
     .btn-arancio { background: #F16522; color: #FFFFFF; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; cursor: pointer; display: inline-block; }
     .btn-nero { background: #111827; color: #FFFFFF; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; cursor: pointer; display: inline-block; }
     .btn-giallo { background: #FACC15; color: #111827; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; cursor: pointer; display: inline-block; }
+    .btn-copia-small { margin-left: 0.4rem; padding: 0.25rem 0.6rem; border: none; border-radius: 6px; background: #F16522; color: #FFFFFF; font-weight: 700; font-size: 0.8rem; cursor: pointer; }
     .esito { margin-top: 0.75rem; font-size: 0.9rem; font-weight: 600; color: #111827; min-height: 1.2rem; }
     footer { background: #111827; color: #FFFFFF; text-align: center; padding: 2rem 1rem; margin-top: 2.5rem; border-top: 4px solid #F16522; scroll-margin-top: 64px; }
     footer a { color: #FACC15; text-decoration: none; font-weight: 600; }
+    footer a.btn-giallo { color: #111827; }
+    footer a.btn-arancio { color: #FFFFFF; }
     .footer-box { max-width: 680px; margin: 1.25rem auto 0 auto; background: #1F2937; border: 1px solid #374151; border-radius: 12px; padding: 1.15rem; }
     .footer-box h3 { margin: 0 0 0.5rem 0; font-size: 1rem; color: #FACC15; }
     .orari-lista { list-style: none; padding: 0; margin: 0.4rem auto 0 auto; max-width: 420px; text-align: left; font-size: 0.92rem; color: #F9FAFB; }
@@ -66,6 +71,8 @@
     <a href="#balloon">Balloon Art &amp; Edicola</a>
     <a href="#galleria">Galleria Lavori</a>
     <a href="#contatti">Via Pilla 72 • Contatti</a>
+    <a class="link-social" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Facebook</a>
+    <a class="link-social" href="https://www.instagram.com/cartolibreriailcappellaiomatto/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 
   <section class="hero">
@@ -111,7 +118,8 @@
       <div class="bottoni">
         <a id="btn-whatsapp-logo" class="btn-arancio" href="https://wa.me/393922898913" target="_blank" rel="noopener">Invia su WhatsApp</a>
         <a class="btn-giallo js-chiama-cell" href="tel:+393922898913">Chiama +393922898913</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn-nero" href="https://www.instagram.com/cartolibreriailcappellaiomatto/" target="_blank" rel="noopener">Instagram</a>
       </div>
       <div id="esito-logo" class="esito" aria-live="polite"></div>
     </div>
@@ -154,7 +162,8 @@
       <div class="bottoni">
         <a id="btn-whatsapp-stampa" class="btn-arancio" href="https://wa.me/393922898913" target="_blank" rel="noopener">Invia su WhatsApp</a>
         <a class="btn-giallo js-chiama-cell" href="tel:+393922898913">Chiama +393922898913</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Facebook</a>
+        <a class="btn-nero" href="https://www.instagram.com/cartolibreriailcappellaiomatto/" target="_blank" rel="noopener">Instagram</a>
       </div>
       <div id="esito-stampa" class="esito" aria-live="polite"></div>
     </div>
@@ -169,179 +178,4 @@
         <div class="scheda scheda-gialla"><h3>Feste e Compleanni</h3><p>Numeri giganti, bouquet di palloncini, centrotavola e composizioni personalizzate con nomi, età e colori a tema.</p></div>
         <div class="scheda scheda-gialla"><h3>Archi, Colonne e Inaugurazioni</h3><p>Allestimenti scenografici per ingressi di negozi, aperture commerciali, eventi sportivi e feste in sala o all'aperto.</p></div>
         <div class="scheda scheda-gialla"><h3>Cerimonie e Lauree</h3><p>Composizioni eleganti per battesimi, comunioni, cresime, anniversari, feste di laurea e matrimoni.</p></div>
-        <div class="scheda scheda-gialla"><h3>Cartoleria ed Edicola</h3><p>Forniture per scuola e ufficio, cancelleria, idee regalo, quotidiani e riviste nel punto vendita di Via Pilla 72.</p></div>
-      </div>
-      <div class="modulo">
-        <div class="campo">
-          <label for="balloon-servizio">Servizio richiesto</label>
-          <select id="balloon-servizio">
-            <option value="Allestimento Balloon Art">Allestimento Balloon Art per festa / evento</option>
-            <option value="Palloncini singoli / numeri">Palloncini singoli / numeri / composizioni</option>
-            <option value="Inaugurazione attività">Inaugurazione attività commerciale</option>
-            <option value="Cartoleria / Edicola">Informazioni Cartoleria / Edicola</option>
-          </select>
-        </div>
-        <div class="campo"><label for="balloon-data">Data dell'evento o ritiro</label><input id="balloon-data" type="text" placeholder="Es. Sabato prossimo / Data precisa"></div>
-        <div class="campo"><label for="balloon-colori">Tema o colori preferiti</label><input id="balloon-colori" type="text" placeholder="Es. Compleanno 18 anni, arancio/nero/oro"></div>
-        <div class="campo"><label for="balloon-note">Dettagli richiesta</label><input id="balloon-note" type="text" placeholder="Es. Arco palloncini, numero, ritiro in negozio..."></div>
-      </div>
-      <div class="bottoni">
-        <a id="btn-whatsapp-balloon" class="btn-arancio" href="https://wa.me/393922898913" target="_blank" rel="noopener">Invia su WhatsApp</a>
-        <a class="btn-giallo js-chiama-cell" href="tel:+393922898913">Chiama +393922898913</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
-      </div>
-      <div id="esito-balloon" class="esito" aria-live="polite"></div>
-    </div>
-  </section>
-
-  <section id="galleria" class="sezione">
-    <div class="box">
-      <span class="badge">Portfolio • Lavori Svolti</span>
-      <h2>Galleria Lavori Svolti</h2>
-      <p>Una raccolta di esempi reali tra progettazione grafica loghi e allestimenti in palloncini realizzati a Pisa.</p>
-      <div class="galleria-grid">
-        <article class="foto-card">
-          <img src="fotologo-2.jpg.jpg" alt="Logo tondo A Way of Life Arena Garibaldi Stadio Romeo Anconetani">
-          <div class="foto-corpo">
-            <span class="foto-tag">Loghi &amp; Stampa</span>
-            <h3>A Way of Life – Pisa</h3>
-            <p>Grafica circolare con pallone rétro e corona d'alloro dedicata all'Arena Garibaldi – Stadio Romeo Anconetani.</p>
-          </div>
-        </article>
-
-        <article class="foto-card">
-          <img src="fotoballoon-2.jpg.jpg" alt="Allestimento in palloncini verde acqua e argento per 18 anni con arco e festoni">
-          <div class="foto-corpo">
-            <span class="foto-tag">Balloon Art</span>
-            <h3>Allestimento 18 Anni</h3>
-            <p>Numeri giganti 18, arco organico in palloncini verde acqua e argento e tendina metallizzata per festa.</p>
-          </div>
-        </article>
-
-        <article class="foto-card">
-          <img src="fotoballoon-3.jpg.jpg" alt="Allestimento Balloon Art personalizzato Il Cappellaio Matto Pisa">
-          <div class="foto-corpo">
-            <span class="foto-tag">Balloon Art</span>
-            <h3>Composizione Palloncini</h3>
-            <p>Allestimento scenografico realizzato su misura per feste, compleanni ed eventi a Pisa.</p>
-          </div>
-        </article>
-
-        <article class="foto-card">
-          <img src="fotoballoon-4.jpg.jpg" alt="Creazione in palloncini su misura Il Cappellaio Matto Pisa">
-          <div class="foto-corpo">
-            <span class="foto-tag">Balloon Art</span>
-            <h3>Allestimento Eventi</h3>
-            <p>Composizioni e decorazioni in palloncini personalizzate nei colori e nello stile della ricorrenza.</p>
-          </div>
-        </article>
-      </div>
-      <div class="bottoni">
-        <a class="btn-giallo js-chiama-cell" href="tel:+393922898913">Chiama +393922898913</a>
-        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Vedi altre foto su Facebook</a>
-      </div>
-    </div>
-  </section>
-
-  <footer id="contatti">
-    <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
-    <p>Via Leopoldo Pilla, 72, 56121 Pisa PI</p>
-    <p>Cellulare / WhatsApp: <a id="footer-cell-link" href="tel:+393922898913">+393922898913</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
-    <p>Facebook: <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">ilcappellaiomattopisa</a></p>
-
-    <div class="footer-box">
-      <h3>Orari di Apertura</h3>
-      <ul class="orari-lista">
-        <li><span>Lunedì – Venerdì</span><span>07:30–12:00 • 16:00–19:00</span></li>
-        <li><span>Sabato</span><span>07:30–12:00</span></li>
-        <li><span>Domenica</span><span>Chiuso</span></li>
-      </ul>
-      <div class="bottoni bottoni-centro">
-        <a class="btn-giallo" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Leopoldo+Pilla,+72,+56121+Pisa+PI" target="_blank" rel="noopener">Apri Via Leopoldo Pilla 72 su Google Maps</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    var CELLULARE_NEGOZIO = "393922898913";
-
-    function creaUrlWhatsApp(testo) {
-      return "https://api.whatsapp.com/send?phone=" + CELLULARE_NEGOZIO + "&text=" + encodeURIComponent(testo);
-    }
-
-    function collegaPulsanteWhatsApp(btnId, esitoId, campi, costruisciTesto) {
-      var btn = document.getElementById(btnId);
-      var esito = document.getElementById(esitoId);
-      if (!btn) return;
-
-      function aggiorna() {
-        btn.href = creaUrlWhatsApp(costruisciTesto());
-      }
-
-      aggiorna();
-
-      for (var i = 0; i < campi.length; i++) {
-        if (!campi[i]) continue;
-        campi[i].addEventListener("input", aggiorna);
-        campi[i].addEventListener("change", aggiorna);
-      }
-
-      btn.addEventListener("click", function () {
-        aggiorna();
-        if (esito) {
-          esito.textContent = "Testo pronto su WhatsApp: se non compare già nella chat, incollalo o tocca Invia.";
-        }
-      });
-    }
-
-    (function () {
-      var cat = document.getElementById("logo-cat"),
-          stampa = document.getElementById("logo-stampa"),
-          nome = document.getElementById("logo-nome"),
-          colori = document.getElementById("logo-colori"),
-          note = document.getElementById("logo-note");
-
-      collegaPulsanteWhatsApp("btn-whatsapp-logo", "esito-logo", [cat, stampa, nome, colori, note], function () {
-        return "Ciao! Vorrei informazioni per la progettazione di un logo:\n" +
-          "- Categoria: " + cat.value + "\n" +
-          "- Nome / Scritta: " + (nome.value.trim() || "Da definire") + "\n" +
-          "- Colori / Stile: " + (colori.value.trim() || "Da concordare") + "\n" +
-          "- Abbinamento: " + stampa.value + "\n" +
-          "- Note: " + (note.value.trim() || "Nessuna nota aggiuntiva");
-      });
-    })();
-
-    (function () {
-      var art = document.getElementById("stampa-articolo"),
-          graf = document.getElementById("stampa-grafica"),
-          qta = document.getElementById("stampa-qta"),
-          det = document.getElementById("stampa-dettagli"),
-          note = document.getElementById("stampa-note");
-
-      collegaPulsanteWhatsApp("btn-whatsapp-stampa", "esito-stampa", [art, graf, qta, det, note], function () {
-        return "Ciao! Vorrei un preventivo per stampa e personalizzazione:\n" +
-          "- Articolo: " + art.value + "\n" +
-          "- Grafica / Logo: " + graf.value + "\n" +
-          "- Quantità indicativa: " + (qta.value.trim() || "Da definire") + "\n" +
-          "- Colori / Posizione: " + (det.value.trim() || "Da concordare") + "\n" +
-          "- Note / Scadenza: " + (note.value.trim() || "Nessuna nota aggiuntiva");
-      });
-    })();
-
-    (function () {
-      var srv = document.getElementById("balloon-servizio"),
-          data = document.getElementById("balloon-data"),
-          col = document.getElementById("balloon-colori"),
-          note = document.getElementById("balloon-note");
-
-      collegaPulsanteWhatsApp("btn-whatsapp-balloon", "esito-balloon", [srv, data, col, note], function () {
-        return "Ciao! Vorrei informazioni su Balloon Art / Cartoleria / Edicola:\n" +
-          "- Servizio: " + srv.value + "\n" +
-          "- Data evento / ritiro: " + (data.value.trim() || "Da definire") + "\n" +
-          "- Tema / Colori: " + (col.value.trim() || "Da concordare") + "\n" +
-          "- Dettagli: " + (note.value.trim() || "Nessun dettaglio aggiuntivo");
-      });
-    })();
-  </script>
-</body>
-</html>
+        <div class="scheda scheda-gialla"><h3>Cartoleria ed Edicola</h3><p>Forniture per scuola e ufficio, cancelleria, idee regalo

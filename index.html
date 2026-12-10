@@ -37,12 +37,18 @@
     .campo input, .campo select, .campo textarea { width: 100%; box-sizing: border-box; padding: 0.6rem 0.7rem; border: 1px solid #D1D5DB; border-radius: 8px; font-family: inherit; font-size: 0.95rem; background: #FFFFFF; color: #111827; }
     .campo-intero { grid-column: 1 / -1; }
     .bottoni { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.1rem; }
+    .bottoni-centro { justify-content: center; margin-top: 1.1rem; }
     .btn-arancio { background: #F16522; color: #FFFFFF; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; cursor: pointer; display: inline-block; }
     .btn-nero { background: #111827; color: #FFFFFF; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; cursor: pointer; display: inline-block; }
     .btn-giallo { background: #FACC15; color: #111827; padding: 0.75rem 1.15rem; border: none; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; cursor: pointer; display: inline-block; }
     .esito { margin-top: 0.75rem; font-size: 0.9rem; font-weight: 600; color: #111827; min-height: 1.2rem; }
     footer { background: #111827; color: #FFFFFF; text-align: center; padding: 2rem 1rem; margin-top: 2.5rem; border-top: 4px solid #F16522; scroll-margin-top: 64px; }
     footer a { color: #FACC15; text-decoration: none; font-weight: 600; }
+    .footer-box { max-width: 680px; margin: 1.25rem auto 0 auto; background: #1F2937; border: 1px solid #374151; border-radius: 12px; padding: 1.15rem; }
+    .footer-box h3 { margin: 0 0 0.5rem 0; font-size: 1rem; color: #FACC15; }
+    .orari-lista { list-style: none; padding: 0; margin: 0.4rem auto 0 auto; max-width: 420px; text-align: left; font-size: 0.92rem; color: #F9FAFB; }
+    .orari-lista li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.25rem 0; border-bottom: 1px solid #374151; }
+    .orari-lista li:last-child { border-bottom: none; }
   </style>
 </head>
 <body>
@@ -239,9 +245,21 @@
 
   <footer id="contatti">
     <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
-    <p>Via Pilla 72, 56121 Pisa (PI)</p>
+    <p>Via Leopoldo Pilla, 72, 56121 Pisa PI</p>
     <p>Cellulare / WhatsApp: <a id="footer-cell-link" href="tel:+393922898913">+393922898913</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
     <p>Facebook: <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">ilcappellaiomattopisa</a></p>
+
+    <div class="footer-box">
+      <h3>Orari di Apertura</h3>
+      <ul class="orari-lista">
+        <li><span>Lunedì – Venerdì</span><span>07:30–12:00 • 16:00–19:00</span></li>
+        <li><span>Sabato</span><span>07:30–12:00</span></li>
+        <li><span>Domenica</span><span>Chiuso</span></li>
+      </ul>
+      <div class="bottoni bottoni-centro">
+        <a class="btn-giallo" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Leopoldo+Pilla,+72,+56121+Pisa+PI" target="_blank" rel="noopener">Apri Via Leopoldo Pilla 72 su Google Maps</a>
+      </div>
+    </div>
   </footer>
 
   <script>

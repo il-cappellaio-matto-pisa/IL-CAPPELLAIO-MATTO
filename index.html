@@ -268,4 +268,41 @@
           "- Nome / Scritta: " + (nome.value.trim() || "Da definire") + "\n" +
           "- Colori / Stile: " + (colori.value.trim() || "Da concordare") + "\n" +
           "- Abbinamento: " + stampa.value + "\n" +
-          "- Note: " + (note.value.trim
+          "- Note: " + (note.value.trim() || "Nessuna nota aggiuntiva");
+      });
+    })();
+
+    (function () {
+      var art = document.getElementById("stampa-articolo"),
+          graf = document.getElementById("stampa-grafica"),
+          qta = document.getElementById("stampa-qta"),
+          det = document.getElementById("stampa-dettagli"),
+          note = document.getElementById("stampa-note");
+
+      collegaPulsanteWhatsApp("btn-whatsapp-stampa", "esito-stampa", function () {
+        return "Ciao! Vorrei un preventivo per stampa e personalizzazione:\n" +
+          "- Articolo: " + art.value + "\n" +
+          "- Grafica / Logo: " + graf.value + "\n" +
+          "- Quantità indicativa: " + (qta.value.trim() || "Da definire") + "\n" +
+          "- Colori / Posizione: " + (det.value.trim() || "Da concordare") + "\n" +
+          "- Note / Scadenza: " + (note.value.trim() || "Nessuna nota aggiuntiva");
+      });
+    })();
+
+    (function () {
+      var srv = document.getElementById("balloon-servizio"),
+          data = document.getElementById("balloon-data"),
+          col = document.getElementById("balloon-colori"),
+          note = document.getElementById("balloon-note");
+
+      collegaPulsanteWhatsApp("btn-whatsapp-balloon", "esito-balloon", function () {
+        return "Ciao! Vorrei informazioni su Balloon Art / Cartoleria / Edicola:\n" +
+          "- Servizio: " + srv.value + "\n" +
+          "- Data evento / ritiro: " + (data.value.trim() || "Da definire") + "\n" +
+          "- Tema / Colori: " + (col.value.trim() || "Da concordare") + "\n" +
+          "- Dettagli: " + (note.value.trim() || "Nessun dettaglio aggiuntivo");
+      });
+    })();
+  </script>
+</body>
+</html>

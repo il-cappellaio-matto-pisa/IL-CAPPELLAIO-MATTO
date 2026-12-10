@@ -161,4 +161,111 @@
       <p>Progettiamo e realizziamo allestimenti in palloncini su misura per ogni ricorrenza, affiancati dai servizi quotidiani di cartoleria ed edicola in Via Pilla 72 a Pisa.</p>
       <div class="griglia">
         <div class="scheda scheda-gialla"><h3>Feste e Compleanni</h3><p>Numeri giganti, bouquet di palloncini, centrotavola e composizioni personalizzate con nomi, età e colori a tema.</p></div>
-        <div class="scheda scheda-gi
+        <div class="scheda scheda-gialla"><h3>Archi, Colonne e Inaugurazioni</h3><p>Allestimenti scenografici per ingressi di negozi, aperture commerciali, eventi sportivi e feste in sala o all'aperto.</p></div>
+        <div class="scheda scheda-gialla"><h3>Cerimonie e Lauree</h3><p>Composizioni eleganti per battesimi, comunioni, cresime, anniversari, feste di laurea e matrimoni.</p></div>
+        <div class="scheda scheda-gialla"><h3>Cartoleria ed Edicola</h3><p>Forniture per scuola e ufficio, cancelleria, idee regalo, quotidiani e riviste nel punto vendita di Via Pilla 72.</p></div>
+      </div>
+      <div class="modulo">
+        <div class="campo">
+          <label for="balloon-servizio">Servizio richiesto</label>
+          <select id="balloon-servizio">
+            <option value="Allestimento Balloon Art">Allestimento Balloon Art per festa / evento</option>
+            <option value="Palloncini singoli / numeri">Palloncini singoli / numeri / composizioni</option>
+            <option value="Inaugurazione attività">Inaugurazione attività commerciale</option>
+            <option value="Cartoleria / Edicola">Informazioni Cartoleria / Edicola</option>
+          </select>
+        </div>
+        <div class="campo"><label for="balloon-data">Data dell'evento o ritiro</label><input id="balloon-data" type="text" placeholder="Es. Sabato prossimo / Data precisa"></div>
+        <div class="campo"><label for="balloon-colori">Tema o colori preferiti</label><input id="balloon-colori" type="text" placeholder="Es. Compleanno 18 anni, arancio/nero/oro"></div>
+        <div class="campo"><label for="balloon-note">Dettagli richiesta</label><input id="balloon-note" type="text" placeholder="Es. Arco palloncini, numero, ritiro in negozio..."></div>
+      </div>
+      <div class="bottoni">
+        <a id="btn-whatsapp-balloon" class="btn-arancio" href="https://wa.me/393922898913" target="_blank" rel="noopener">Invia su WhatsApp</a>
+        <a class="btn-giallo js-chiama-cell" href="tel:+393922898913">Chiama +393922898913</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Pagina Facebook</a>
+      </div>
+      <div id="esito-balloon" class="esito" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="galleria" class="sezione">
+    <div class="box">
+      <span class="badge">Portfolio • Lavori Svolti</span>
+      <h2>Galleria Lavori Svolti</h2>
+      <p>Una raccolta di esempi reali tra progettazione grafica loghi e allestimenti in palloncini realizzati a Pisa.</p>
+      <div class="galleria-grid">
+        <article class="foto-card">
+          <img src="fotologo-2.jpg.jpg" alt="Logo tondo A Way of Life Arena Garibaldi Stadio Romeo Anconetani">
+          <div class="foto-corpo">
+            <span class="foto-tag">Loghi &amp; Stampa</span>
+            <h3>A Way of Life – Pisa</h3>
+            <p>Grafica circolare con pallone rétro e corona d'alloro dedicata all'Arena Garibaldi – Stadio Romeo Anconetani.</p>
+          </div>
+        </article>
+
+        <article class="foto-card">
+          <img src="fotoballoon-2.jpg.jpg" alt="Allestimento in palloncini verde acqua e argento per 18 anni con arco e festoni">
+          <div class="foto-corpo">
+            <span class="foto-tag">Balloon Art</span>
+            <h3>Allestimento 18 Anni</h3>
+            <p>Numeri giganti 18, arco organico in palloncini verde acqua e argento e tendina metallizzata per festa.</p>
+          </div>
+        </article>
+
+        <article class="foto-card">
+          <img src="fotoballoon-1.jpg.jpg" alt="Composizione regalo con pallone I Love You a pois e orsetto di peluche">
+          <div class="foto-corpo">
+            <span class="foto-tag">Idee Regalo</span>
+            <h3>Pallone I Love You &amp; Orsetto</h3>
+            <p>Composizione regalo con pallone sagomato a pois fucsia e nero, fiocchi rossi e peluche alla base.</p>
+          </div>
+        </article>
+      </div>
+      <div class="bottoni">
+        <a class="btn-giallo js-chiama-cell" href="tel:+393922898913">Chiama +393922898913</a>
+        <a class="btn-nero" href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">Vedi altre foto su Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contatti">
+    <p><strong>Cartolibreria Balloon Art Edicola Il Cappellaio Matto</strong></p>
+    <p>Via Pilla 72, 56121 Pisa (PI)</p>
+    <p>Cellulare / WhatsApp: <a id="footer-cell-link" href="tel:+393922898913">+393922898913</a> • Email: <a href="mailto:alessiomagli1972@gmail.com">alessiomagli1972@gmail.com</a></p>
+    <p>Facebook: <a href="https://www.facebook.com/ilcappellaiomattopisa" target="_blank" rel="noopener">ilcappellaiomattopisa</a></p>
+  </footer>
+
+  <script>
+    var CELLULARE_NEGOZIO = "393922898913";
+
+    function creaUrlWhatsApp(testo) {
+      return "https://wa.me/" + CELLULARE_NEGOZIO + "?text=" + encodeURIComponent(testo);
+    }
+
+    function collegaPulsanteWhatsApp(btnId, esitoId, costruisciTesto) {
+      var btn = document.getElementById(btnId);
+      var esito = document.getElementById(esitoId);
+      if (!btn) return;
+
+      btn.addEventListener("click", function () {
+        btn.href = creaUrlWhatsApp(costruisciTesto());
+        if (esito) {
+          esito.textContent = "Apertura chat WhatsApp con il riepilogo compilato...";
+        }
+      });
+    }
+
+    (function () {
+      var cat = document.getElementById("logo-cat"),
+          stampa = document.getElementById("logo-stampa"),
+          nome = document.getElementById("logo-nome"),
+          colori = document.getElementById("logo-colori"),
+          note = document.getElementById("logo-note");
+
+      collegaPulsanteWhatsApp("btn-whatsapp-logo", "esito-logo", function () {
+        return "Ciao! Vorrei informazioni per la progettazione di un logo:\n" +
+          "- Categoria: " + cat.value + "\n" +
+          "- Nome / Scritta: " + (nome.value.trim() || "Da definire") + "\n" +
+          "- Colori / Stile: " + (colori.value.trim() || "Da concordare") + "\n" +
+          "- Abbinamento: " + stampa.value + "\n" +
+          "- Note: " + (note.value.trim

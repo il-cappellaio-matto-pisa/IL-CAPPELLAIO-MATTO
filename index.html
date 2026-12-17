@@ -198,4 +198,206 @@
     }
     .btn:hover { transform: translateY(-1px); }
     .btn-primary { background: var(--primary); color: #ffffff; }
-    .btn-primary:hover
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-whatsapp { background: #16a34a; color: #ffffff; }
+    .btn-whatsapp:hover { background: #15803d; }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.18); }
+
+    section { padding: 3.5rem 1.25rem; }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.5rem;
+    }
+    .section-header h2 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      color: var(--dark);
+    }
+    .section-header p { margin: 0; color: var(--muted); }
+
+    .grid-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.35rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 14px rgba(17, 24, 39, 0.04);
+    }
+    .service-card {
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .service-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: 0 8px 20px rgba(234, 88, 12, 0.12);
+    }
+    .service-card.active {
+      border: 2px solid var(--primary);
+      background: #fff7ed;
+    }
+    .card-icon {
+      font-size: 1.85rem;
+      margin-bottom: 0.65rem;
+      display: inline-block;
+    }
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.15rem;
+      color: var(--dark);
+    }
+    .card p { margin: 0; color: var(--text); font-size: 0.94rem; }
+    .service-cta-hint {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    /* Scheda informativa che si apre sotto i servizi */
+    .service-detail-panel {
+      margin-top: 1.5rem;
+      background: #ffffff;
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 1.6rem;
+      box-shadow: 0 10px 26px rgba(17, 24, 39, 0.08);
+    }
+    .service-detail-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .service-detail-header h3 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: var(--dark);
+    }
+    .close-panel-btn {
+      background: #f3f4f6;
+      color: var(--dark);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.4rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .close-panel-btn:hover { background: #e5e7eb; }
+    .service-detail-body {
+      color: var(--text);
+      font-size: 0.96rem;
+      margin-bottom: 1.25rem;
+    }
+    .service-detail-list {
+      margin: 0.75rem 0 0;
+      padding-left: 1.2rem;
+    }
+    .service-detail-list li {
+      margin-bottom: 0.35rem;
+    }
+    .service-detail-actions {
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .gallery-section {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .grid-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+    .gallery-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+      background: #e5e7eb;
+    }
+    .gallery-caption { padding: 0.95rem 1rem; }
+    .gallery-caption strong {
+      display: block;
+      font-size: 0.98rem;
+      margin-bottom: 0.25rem;
+      color: var(--dark);
+    }
+    .gallery-caption span {
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    /* Modulo richiesta informazioni */
+    .request-section {
+      background: #fff7ed;
+      border-bottom: 1px solid #fed7aa;
+    }
+    .form-box {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--dark);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.72rem 0.85rem;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--dark);
+      background: #ffffff;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
